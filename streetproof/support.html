@@ -183,7 +183,7 @@
       <div class="faq">
         <div class="faq-item" data-tags="">
           <button class="faq-question"><span>What devices does StreetProof work on?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
-          <div class="faq-answer"><div class="faq-answer-inner"><p>StreetProof runs on iPhone, with an optional Apple Watch app. There's no Android or web version at this time.</p></div></div>
+          <div class="faq-answer"><div class="faq-answer-inner"><p>StreetProof runs on iPhone, with an optional Apple Watch app. On iPhone Duo it uses both screens and works half open. There's no Android or web version at this time.</p></div></div>
         </div>
         <div class="faq-item" data-tags="map">
           <button class="faq-question"><span>How is the app laid out?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -198,12 +198,20 @@
             <p>Each tab remembers where you left it. During a run the tabs give way to the run controls.</p>
           </div></div>
         </div>
+        <div class="faq-item" data-tags="map">
+          <button class="faq-question"><span>Does StreetProof work on iPhone Duo?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+          <div class="faq-answer"><div class="faq-answer-inner">
+            <p>Yes, on both screens. The tabs sit in a column down the right edge, beside the map's buttons and, during a run, the run controls.</p>
+            <p>On the inner screen, History and Progress show the list on the left and the run or city you tap on the right. Proof puts the picture on one side of the fold and its options on the other, and after a run the card sits on the left with your route on the right. Half open, nothing sits in the fold.</p>
+          </div></div>
+        </div>
         <div class="faq-item" data-tags="">
           <button class="faq-question"><span>How do I record a run?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
           <div class="faq-answer"><div class="faq-answer-inner">
             <p>On the map, tap the green <em>Run</em> button, then <em>Go</em>. Before you tap Go, the settings button beside it lets you check your activity, your in-run metrics and Auto-Pause, plus split announcements, Proof Pin Sound and Location Beacon with StreetProof+. Anything you change there is saved to Settings too. Tap &times; to back out.</p>
             <p>During the run, your three chosen stats sit above <em>Pause</em>, <em>End Run</em> and <em>Lock</em>. To finish, tap End Run, then End Run again on the card that asks (or Keep Going).</p>
-            <p>When you're done, a card shows the run's distance, time and pace (plus your new pins and your city's progress with StreetProof+), with <em>Proof</em> and <em>Details</em> one tap away. On Apple Watch, tap Start Run on the watch's home screen.</p>
+            <p>When you're done, a card shows the run's distance, time and pace (plus your new pins and your city's progress with StreetProof+), with <em>Proof</em> and <em>Details</em> one tap away.</p>
+            <p>On Apple Watch, tap <em>Run</em> on the watch's home screen, then <em>Go</em>. Before you tap Go, Quick Settings lets you switch between Run and Walk and check your metrics, Auto-Pause and alerts. Mid-run the map fills the screen; tap the pill at the bottom for your stats with <em>Pause</em> and <em>End</em>. To finish, tap End, then End Run on the card that asks.</p>
             <p>Recording a workout needs iOS 26 or later. On earlier versions, the app still shows all your history.</p>
           </div></div>
         </div>
@@ -212,6 +220,7 @@
           <div class="faq-answer"><div class="faq-answer-inner">
             <p>Open <em>Menu &rarr; Settings</em> and set Default Activity to Walking before you start, or switch Activity to Walk in the run bar's settings before you tap Go. Every workout you record after that will be saved as a walk until you change the setting back.</p>
             <p>The default is Running, so if you switch back and forth between running and walking, remember to update this setting each time you change activities.</p>
+            <p>The Apple Watch keeps its own activity: set it in the watch's <em>Settings &rarr; Activity</em>, or with the Run | Walk switch in Quick Settings before you tap Go.</p>
           </div></div>
         </div>
         <div class="faq-item" data-tags="apple-watch">
@@ -244,7 +253,14 @@
         <div class="faq-item" data-tags="apple-watch map metrics">
           <button class="faq-question"><span>What can I configure on the Apple Watch app?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
           <div class="faq-answer"><div class="faq-answer-inner">
-            <p>Open Settings from the watch app's home screen (the gear). You'll find map layers (past routes and, with StreetProof+, Proof Pins with per-city control), custom routes to show or hide, split notifications (vibrate, an on-screen alert, or spoken with StreetProof+), new-pin alerts and heart rate zone cues with StreetProof+, run display options like starting on the metrics screen or adding distance and time to the map screen, your in-run metric slots, and a Sync Now button to pull the latest from your phone.</p>
+            <p>Open <em>Settings</em> from the watch app's home screen. It has four groups:</p>
+            <ul>
+              <li><em>Workout</em>: your activity (Run or Walk), <em>Metrics Display</em> (one to three in-run stats, Larger First Metric, and Metrics-First to open every run on your stats with the map one tap away), Auto-Pause, and Location Beacon with StreetProof+.</li>
+              <li><em>Alerts</em>: splits (vibrate, on screen, or spoken with StreetProof+), and with StreetProof+ new pins and heart rate zone cues.</li>
+              <li><em>Map</em>: past routes, Businesses &amp; Places, custom routes to show or hide, and with StreetProof+ Proof Pins with per-city control.</li>
+              <li><em>From Your iPhone</em>: a Sync Now button to pull the latest from your phone.</li>
+            </ul>
+            <p>The Quick Settings on the Go screen change the same settings, so a change there sticks.</p>
           </div></div>
         </div>
       </div>
@@ -381,22 +397,23 @@
           <button class="faq-question"><span>How are heart rate zones calculated, and can I adjust them?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
           <div class="faq-answer"><div class="faq-answer-inner">
             <p>StreetProof uses five zones, built from your own numbers rather than a formula alone. Open <em>Menu &rarr; Settings &rarr; Heart Rate Zones</em> to see your numbers and the five zones they produce.</p>
-            <p>Zones are <em>Automatic</em> by default: StreetProof works out your max heart rate from your own recorded activity and reads your resting heart rate from Apple Health. Each run is measured against the heart rate you had at the time, so a run from years ago isn't judged by today's numbers.</p>
-            <p>If you know better values — say you've done a real max test — switch Zones to <em>Manual</em>, tap <em>Set Values Manually</em> and enter your own max or resting rate. Manual values apply to every run, however old. Clear a field to go back to the calculated value.</p>
+            <p><em>Max Heart Rate</em> can come from three places. <em>From your activity</em> works it out from your own hardest recorded efforts, and measures each run against the max you had at the time, so a run from years ago isn't judged by today's numbers. <em>From your age</em> uses the estimate for your age on each run's day. <em>Enter it</em> takes your own number — say from a real max test — and applies it to every run, however old.</p>
+            <p><em>Resting Heart Rate</em> comes <em>From Apple Health</em>, or you can enter it, or choose <em>Don't use</em>, and your zones are then simple percentages of your max.</p>
+            <p>If a run has heart rate but no zones are set up yet, its Metrics tab asks for your birth year to get you started.</p>
             <p>Your time in each zone appears on every workout's Metrics tab. Charts are computed on demand, so adjusting your zones updates past workouts too.</p>
           </div></div>
         </div>
         <div class="faq-item" data-tags="metrics apple-watch buying">
           <button class="faq-question"><span>How do I get alerted when I leave my heart rate zone?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
           <div class="faq-answer"><div class="faq-answer-inner">
-            <p>Zone alerts are a StreetProof+ feature, set on the Apple Watch. In the watch app's Settings, the Heart Rate Zones section has <em>Vibrate</em> and <em>Announce</em> toggles, plus <em>Zone Cue Settings</em> where you pick what you're watching for: a ceiling (alert when you go above a zone), a floor (below), or a band spanning zones you choose.</p>
-            <p>When you drift out, you get a tap on the wrist, a spoken cue, or both — and a quieter one when you're back in. With both toggles off, no cues fire.</p>
+            <p>Zone alerts are a StreetProof+ feature, set on the Apple Watch: <em>Settings &rarr; Alerts &rarr; Heart Rate Zones</em>. Pick your target — one zone, a band of zones, or staying at or below (or at or above) a zone — then how each cue reaches you: <em>Vibrate</em>, <em>Voice</em>, <em>Show</em>, or any of them together. Show puts a card on screen with the cue, how far out of your zone you are, and where your heart rate sits across the five zones.</p>
+            <p>Under Extra Cues, <em>Repeat</em> reminds you while you stay out of your zone and <em>Back in Zone</em> tells you when you're back. Your zones come from your iPhone, so set them up there first; until then the watch's zone rows read <em>Set up on iPhone</em>.</p>
           </div></div>
         </div>
         <div class="faq-item" data-tags="metrics apple-watch">
           <button class="faq-question"><span>Can I change which stats show during a run?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
           <div class="faq-answer"><div class="faq-answer-inner">
-            <p>Yes. On the phone, pick the three stats shown during a run in <em>Menu &rarr; Settings &rarr; In-Activity Metrics</em>, or under Metrics in the run bar's settings before you tap Go. New pins is one of the choices with StreetProof+. On the watch, open Settings &rarr; Active Run Metrics to choose up to four stats and emphasize the one you care about most.</p>
+            <p>Yes. On the phone, pick the three stats shown during a run in <em>Menu &rarr; Settings &rarr; Metrics Display</em>, or under Metrics in the run bar's settings before you tap Go. New pins is one of the choices with StreetProof+. On the watch, open <em>Settings &rarr; Metrics Display</em> (or Quick Settings before you tap Go) to choose one to three stats; <em>Larger First Metric</em> makes the first one bigger.</p>
           </div></div>
         </div>
         <div class="faq-item" data-tags="metrics">
@@ -404,13 +421,13 @@
           <div class="faq-answer"><div class="faq-answer-inner">
             <p>On iPhone, tap <em>Pause</em> under your stats; it turns into a green <em>Resume</em>. A pause you start stays until you tap Resume, so walking around won't end it.</p>
             <p><em>Auto-Pause</em> is on by default: it pauses a run recorded on your iPhone when you stop moving and picks up again when you move. Tapping Pause during an auto-pause turns it into one you end yourself. Prefer to pause only by hand? Turn Auto-Pause off in <em>Menu &rarr; Settings</em>, or in the run bar's settings before you tap Go. The change applies from your next run.</p>
-            <p>On Apple Watch, the watch pauses automatically when you stop and resumes when you move. It has no pause button, and the iPhone's Auto-Pause switch doesn't change it.</p>
+            <p>On Apple Watch, tap the pill at the bottom of the map and then <em>Pause</em>; tap <em>Resume</em> to carry on. A yellow edge around the screen shows the run is paused. The watch has its own Auto-Pause, on by default, in the watch's <em>Settings &rarr; Workout</em> or in Quick Settings before you tap Go; the iPhone's switch doesn't change it. During an auto-pause the watch reads <em>Auto-Paused</em> and picks up again by itself when you move.</p>
           </div></div>
         </div>
         <div class="faq-item" data-tags="metrics">
           <button class="faq-question"><span>Why doesn't movement while paused count?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
           <div class="faq-answer"><div class="faq-answer-inner">
-            <p>A pause means you've stepped out of the run: waiting at a light, grabbing water, walking back to your door. So on a run recorded on your iPhone, anything you do while paused, whether you paused by hand or Auto-Pause did, isn't part of it: no distance, no route line and no Proof Pins. Your distance, pace and map show only the running you actually did.</p>
+            <p>A pause means you've stepped out of the run: waiting at a light, grabbing water, walking back to your door. So on a run recorded on your iPhone or Apple Watch, anything you do while paused, whether you paused by hand or Auto-Pause did, isn't part of it: no distance, no route line and no Proof Pins. Your distance, pace and map show only the running you actually did.</p>
           </div></div>
         </div>
         <div class="faq-item" data-tags="metrics">
@@ -424,7 +441,7 @@
           <button class="faq-question"><span>How are splits handled?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
           <div class="faq-answer"><div class="faq-answer-inner">
             <p>StreetProof tracks your splits at every mile, or every kilometer if you switch units in <em>Menu &rarr; Settings</em>.</p>
-            <p>On the Apple Watch, you can get a notification at each split: vibrate, an on-screen alert, or both, set in the watch app's settings. With StreetProof+, each split can also be spoken out loud as you run, on the watch or on your iPhone (turn on Announce Splits in <em>Menu &rarr; Settings &rarr; Notifications</em> or in the run bar's settings).</p>
+            <p>On the Apple Watch, you can get an alert at each split: a vibration, the split on screen, or both, set in the watch's <em>Settings &rarr; Alerts &rarr; Splits</em>. With StreetProof+, each split can also be spoken out loud as you run, on the watch (Voice, in the same place) or on your iPhone (turn on Announce Splits in <em>Menu &rarr; Settings &rarr; Alerts</em> or in the run bar's settings).</p>
             <p>After the run, your splits are on the workout's Metrics tab, from the <em>History</em> tab. One quirk: Apple limits third-party apps from using their split format in Apple Fitness, so your splits display there as laps.</p>
           </div></div>
         </div>
