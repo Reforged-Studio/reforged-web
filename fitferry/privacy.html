@@ -43,7 +43,7 @@
         <span class="tag">Privacy policy</span>
         <h1>Your data never reaches us.</h1>
         <p class="sub">This policy describes how FitFerry handles your information. The short version: FitFerry does its work on your iPhone or iPad, and we collect nothing.</p>
-        <p class="doc-date">Last updated: October 6, 2026</p>
+        <p class="doc-date">Last updated: November 27, 2026</p>
       </div>
     </section>
 
@@ -65,13 +65,13 @@
         </div>
 
         <h2>What FitFerry does with your data</h2>
-        <p>FitFerry reads workout files you choose (GPX, TCX, FIT, or zip and gzip archives containing them) and, at your explicit direction, writes their contents to Apple Health on your device. It can also read workouts from Apple Health, again only when you ask it to, in order to create GPX or TCX files that you save or share yourself.</p>
+        <p>FitFerry reads workout files you choose (GPX, TCX, FIT, or zip and gzip archives containing them) and, at your explicit direction, writes their contents to Apple Health on your device. It also reads workouts from Apple Health: to create the GPX or TCX files you export and then save or share yourself, to spot files already in Health and likely duplicates, to count the free imports you've used, and to repair or delete workouts it wrote. All of that happens on your device.</p>
         <p>All parsing, importing, and exporting is performed locally, on your device. FitFerry has no server component. FitFerry never sends your files or your health data to us. The only part of them that ever leaves your device is a single map point, which Apple's frameworks send to Apple to look up a place name or a time zone, as described under "What goes to Apple".</p>
 
         <h2>Health data (HealthKit)</h2>
-        <p>FitFerry uses Apple's HealthKit framework. It requests permission to read and write workout data, and it uses that access only to carry out the imports and exports you initiate. Specifically:</p>
+        <p>FitFerry uses Apple's HealthKit framework. It requests permission to read and write workout data, and it uses that access only for the features described above. Specifically:</p>
         <ul>
-          <li>Health data is read or written only at your explicit direction, when you choose to import a file or to export workouts.</li>
+          <li>Health data is written or deleted only at your direction: when you import a file (including to repair a map) or delete what FitFerry wrote. FitFerry reads it only for the features described above.</li>
           <li>Health data never reaches us. The only part of it that leaves your device is the starting point of a workout's route, which Apple looks up for a place name (see "What goes to Apple").</li>
           <li>Health data is never used for advertising, marketing, or any similar purpose.</li>
           <li>Health data is never shared with, sold to, or disclosed to third parties.</li>
