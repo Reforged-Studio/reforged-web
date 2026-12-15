@@ -355,7 +355,10 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: 1fr; }
   .big-f { width: 340px; right: -90px; bottom: -80px; }
-  .page-hero .big-f { width: 240px; right: -32px; bottom: -55px; }
+  /* Narrow screens: the mark gets its own strip below the text, so the
+     two never overlap. Same crop as the other blocks. */
+  .page-hero .big-f { width: 150px; right: -20px; bottom: -34px; }
+  .page-hero .wrap { padding-bottom: 132px; }
   .cta-band .big-f { width: 220px; right: -30px; bottom: -50px; }
   .device { margin-top: 0.5rem; }
   .features-grid { grid-template-columns: 1fr; gap: 2.25rem; }
@@ -367,6 +370,7 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
   .site-nav a { font-size: 0.875rem; }
   .hero h1 { font-size: clamp(2.4rem, 11vw, 2.75rem); }
   .hero .tag { font-size: 0.75rem; letter-spacing: 0.06em; }
+  a.sign { font-size: 0.8125rem; padding: 7px 12px; gap: 7px; }
 }
 
 /* ---- Print (the privacy policy is a document people may print) ------------- */
