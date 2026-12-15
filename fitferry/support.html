@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — FitFerry</title>
-  <meta name="description" content="FitFerry support: importing from Garmin, Strava, and other apps, what comes over, duplicates and updates, maps in Apple Fitness, exports, purchases, and privacy.">
+  <meta name="description" content="FitFerry support: moving from other apps, what comes over, duplicates and updates, maps in Apple Fitness, exports, purchases, and privacy.">
   <meta name="theme-color" content="#1EB093">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231EB093'/><path fill='%23fff' d='M86 21 L69.9 9.4 L69.9 13 L38 13 Q21.2 13 21.2 30.4 L21.2 87 L37.2 87 L37.2 65 L25.4 53.1 L37.2 41.3 L37.2 31 Q37.2 29 39 29 L69.9 29 L69.9 32.7 Z'/><path fill='%23fff' d='M27.2 53.1 L37.6 42.7 L37.7 45.3 L71.6 45.3 L71.6 61 L37.7 61 L37.6 63.6 Z'/></svg>">
   <link rel="stylesheet" href="styles.css">
@@ -50,7 +50,7 @@
     <div class="signs">
       <div class="wrap">
         <a class="sign" href="#start"><span class="arr" aria-hidden="true">→</span> GETTING STARTED</a>
-        <a class="sign" href="#moving"><span class="arr" aria-hidden="true">→</span> GARMIN, STRAVA &amp; OTHERS</a>
+        <a class="sign" href="#moving"><span class="arr" aria-hidden="true">→</span> MOVING FROM OTHER APPS</a>
         <a class="sign" href="#imported"><span class="arr" aria-hidden="true">→</span> WHAT GETS IMPORTED</a>
         <a class="sign" href="#duplicates"><span class="arr" aria-hidden="true">→</span> DUPLICATES &amp; UPDATES</a>
         <a class="sign" href="#fitness"><span class="arr" aria-hidden="true">→</span> MAPS &amp; FITNESS</a>
@@ -81,39 +81,26 @@
         <p>If Health asks how much data to share, choose All Recorded Data. With Past 30 Days, FitFerry can't see older workouts from your other apps, so they're missing from the Export tab and from the duplicate checks.</p>
 
         <h3 id="new-permissions">Why is FitFerry asking for Health access again?</h3>
-        <p>Version 1.5 brings over more of each workout, and Apple asks you to approve each new kind of data. The next time you import or open the Export tab, Health asks once about running power, running speed, stride length, ground contact time, vertical oscillation, cycling power, cycling speed, and swimming strokes.</p>
-        <p>Turn them all on. If one is off, a file that contains that kind of data may not import until you turn it on in Settings. Steps are separate: you're asked about those only if you choose <a href="#cadence">Add Steps</a>.</p>
+        <p>After an update that brings over more of each workout, Apple asks you to approve each new kind of data. The next time you import or open the Export tab, Health asks once about running power, running speed, stride length, ground contact time, vertical oscillation, cycling power, cycling speed, and swimming strokes.</p>
+        <p>Turn them all on. If one is off, a file that contains that kind of data won't import. It's marked Failed, with a note that Health access is missing and an Open Settings button. <a href="#health-access">Turn the access on</a>, then import the file again.</p>
+        <p>Steps are separate: you're asked about those only if you choose <a href="#cadence">Add Steps</a>.</p>
 
-        <h3 id="devices">Which devices and languages does it support?</h3>
-        <p>iPhone, iPad, and iPhone Duo, with iOS 18 or iPadOS 18 or later. FitFerry is available in English, French, German, Spanish, and Japanese. Workout names and file names stay as they are in your files.</p>
+        <h3 id="devices">Which devices does it work on?</h3>
+        <p>iPhone, iPad, and iPhone Duo, with iOS 18 or iPadOS 18 or later. On iPhone Duo, FitFerry has layouts made for its larger display.</p>
 
-        <h2 id="moving">Moving from Garmin, Strava, and others</h2>
+        <h3 id="languages">Which languages is it available in?</h3>
+        <p>English, French, German, Spanish, and Japanese. Workout names from your files, file names, and format names like GPX, TCX, and FIT aren't translated. This page uses the English names of buttons and screens.</p>
 
-        <h3 id="strava">How do I bring over my Strava history?</h3>
-        <ul>
-          <li>On the Strava website (not the app), go to Settings → My Account → "Download or Delete Your Account" → Request Your Archive. Strava emails you a link, usually within a few hours.</li>
-          <li>Open the email on your iPhone or iPad and tap the link. Safari saves the zip, whose name starts with "export_", to Files → Downloads.</li>
-          <li>In FitFerry, tap Choose Files → Browse → Downloads and pick the zip.</li>
-        </ul>
-        <p>FitFerry takes each activity's name and type from the export, and ignores the photos and other files in it.</p>
+        <h2 id="moving">Moving from other apps</h2>
 
-        <h3 id="garmin">How do I bring over my Garmin history?</h3>
-        <ul>
-          <li>On garmin.com, sign in and go to Account → Data Management → Export Your Data. Garmin emails you a link, which can take a day or more.</li>
-          <li>Open the link on your iPhone or iPad. The zip lands in Files → Downloads.</li>
-          <li>In FitFerry, tap Choose Files and pick the zip. FitFerry opens the smaller zips inside it for you.</li>
-        </ul>
-        <p>Garmin keeps activity names in a separate file that FitFerry doesn't read, so you'll see file names instead.</p>
+        <h3 id="platforms">Which platforms or apps can I move my workouts from?</h3>
+        <p>Any app, watch, or service that lets you export GPX, TCX, or FIT files. When you have a choice, pick FIT: it usually holds the most detail.</p>
+        <p>The full-account export zips from Strava and Garmin work as they are, with no unzipping. Strava's export supplies each activity's name and type. Garmin keeps activity names in a file FitFerry doesn't read, so you'll see file names instead.</p>
+        <p>To find out how to request an export, see that service's own help pages.</p>
 
-        <h3 id="other-apps">Can I move from another app or watch?</h3>
-        <p>Yes, if it can export GPX, TCX, or FIT files. Look for an export option in the app's settings or on its website. When you have a choice, pick FIT: it usually holds the most detail.</p>
-
-        <h3 id="large">Can I import thousands of workouts at once?</h3>
-        <p>Yes. Plug in your device and leave FitFerry open. It keeps the screen awake while it works, and a very large import can take a while. If FitFerry says there's more than it can open at once, pick fewer files at a time. A summary at the end shows what was imported and what wasn't.</p>
-        <p>If your iPhone gets too hot, you'll see "Paused while your iPhone cools down." Leave it open, and the import goes on by itself. It also waits while your iPhone is locked.</p>
-
-        <h3 id="interrupted">What if an import is interrupted?</h3>
-        <p>Open FitFerry again and it offers to resume the remaining files or discard them. Tapping Cancel during an import finishes the current file and marks the rest Not Attempted. You can always pick the same files again, because workouts already imported are skipped.</p>
+        <h3 id="long-import">What happens during a long import?</h3>
+        <p>FitFerry keeps the screen awake while it works, and one bad file never stops the rest. If your iPhone gets too hot, the import pauses, then carries on by itself once it cools down. A summary at the end shows what was imported and what wasn't.</p>
+        <p>Tapping Cancel finishes the current file and marks the rest Not Attempted. If the app closes partway through, FitFerry offers to resume the remaining files the next time you open it. You can always pick the same files again, because workouts already imported are skipped.</p>
 
         <h2 id="imported">What gets imported</h2>
 
@@ -128,17 +115,8 @@
         </ul>
         <p>FIT files usually hold the most, and GPX files the least: a GPX file has no laps or pauses to bring over. Open a file in the File Inspector to see exactly what it has.</p>
 
-        <h3 id="whats-not-included">What doesn't come over?</h3>
-        <ul>
-          <li>Daily health data from a watch, such as sleep, resting heart rate, and all-day steps. FitFerry imports workouts only.</li>
-          <li>Distance for activities such as rowing, paddling, and skiing. The workout, its route, and its heart rate still come over.</li>
-          <li>Power and speed for anything other than runs and rides.</li>
-          <li>Running cadence, unless you choose <a href="#cadence">Add Steps</a>.</li>
-          <li>Photos, comments, and gear.</li>
-        </ul>
-
         <h3 id="not-a-workout">Why do some files say "Not a workout"?</h3>
-        <p>Because they hold something else. Exports from Garmin and others can include daily health data, planned routes, training plans, and device settings alongside your activities. Nothing is wrong with those files, and nothing of yours was lost. FitFerry groups them together, doesn't import them, and doesn't count them toward your free imports.</p>
+        <p>Because they hold something else. Exports from Garmin and others can include planned routes, training plans, and device settings alongside your activities, and daily health data such as sleep, resting heart rate, and all-day steps. FitFerry imports workouts only. Nothing is wrong with those files, and nothing of yours was lost. FitFerry groups them together, doesn't import them, and doesn't count them toward your free imports.</p>
 
         <h3 id="wont-import">Why won't a file import?</h3>
         <p>Tap the file in the Import Log to see why. The usual reasons:</p>
@@ -167,7 +145,7 @@
 
         <h3 id="elevation">Where's my elevation gain?</h3>
         <p>FitFerry adds elevation gain only when the file states a total. FIT files usually do. GPX and TCX files don't, and FitFerry won't guess. The route's altitudes come over either way.</p>
-        <p>Workouts imported with FitFerry 1.0 have no elevation gain. To add it from a FIT file, <a href="#delete">delete the workout</a> and import the file again. Without the unlock, that uses a free import.</p>
+        <p>Workouts imported with an early version of FitFerry have no elevation gain. To add it from a FIT file, <a href="#delete">delete the workout</a> and import the file again. Without the unlock, that uses a free import.</p>
 
         <h3 id="wrong-time">Why is a workout at the wrong time?</h3>
         <p>Some files don't say which time zone they use. FitFerry reads those as UTC and tells you so in the File Inspector, which means the workout can be off by a few hours. If the app you exported from offers a FIT file, try that instead.</p>
@@ -199,7 +177,7 @@
 
         <h3 id="start-over">How do I start over with a clean import?</h3>
         <p>Keep your original files or export zip handy. Choose Delete Everything FitFerry Imported, then import the files again. Workouts from your watch and other apps aren't touched.</p>
-        <p>Without the unlock, the new import counts toward your 3 free imports, even if you imported the same files before. If you only want the details added in 1.5, you don't need to start over: <a href="#update">update your workouts</a> instead.</p>
+        <p>Without the unlock, the new import counts toward your 3 free imports, even if you imported the same files before. If you only want the newer details, you don't need to start over: <a href="#update">update your workouts</a> instead.</p>
 
         <h2 id="fitness">Maps and Fitness</h2>
 
@@ -262,7 +240,8 @@
         <p>FitFerry pauses and offers the unlock. If you buy it, the import carries on from there. If not, it stops, and the workouts already imported stay in Health.</p>
 
         <h3 id="restore">I bought the unlock. How do I get it back on a new device?</h3>
-        <p>Sign in with the same Apple Account, and FitFerry should recognize your purchase. If it doesn't, tap Restore Purchases on the unlock screen, which appears when your free imports run out.</p>
+        <p>Sign in with the same Apple Account. FitFerry checks for your purchase by itself each time it opens.</p>
+        <p>If imports are still locked, tap Restore Purchases. It's on the unlock screen, below the purchase button, and nowhere else in the app. That screen opens when your free imports are used up and you import another new workout.</p>
 
         <h2 id="privacy">Privacy and data</h2>
 
