@@ -253,6 +253,9 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
 /* Three cards: three across, or one column (below), never two and one */
 .features-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2.5rem; }
 .feature { border-top: 3px solid var(--ink); padding-top: 1.1rem; }
+/* Five cards: the first spans the full width, the other four pair up below it */
+.feature.lead { grid-column: 1 / -1; }
+.feature.lead p { max-width: 54rem; text-wrap: balance; }
 .feature h3 {
   font-size: 1.1875rem; font-weight: 800; letter-spacing: -0.02em;
   display: flex; gap: 10px; align-items: baseline; margin-bottom: 0.4rem;
