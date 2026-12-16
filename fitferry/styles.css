@@ -247,15 +247,10 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
 
 /* Features */
 .features-grid {
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2.75rem 3.5rem; margin-top: 3rem;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.75rem 2.5rem; margin-top: 3rem;
 }
-/* Three cards: three across, or one column (below), never two and one */
-.features-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2.5rem; }
 .feature { border-top: 3px solid var(--ink); padding-top: 1.1rem; }
-/* Five cards: the first spans the full width, the other four pair up below it */
-.feature.lead { grid-column: 1 / -1; }
-.feature.lead p { max-width: 54rem; text-wrap: balance; }
 .feature h3 {
   font-size: 1.1875rem; font-weight: 800; letter-spacing: -0.02em;
   display: flex; gap: 10px; align-items: baseline; margin-bottom: 0.4rem;
@@ -379,6 +374,13 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
 
 /* ---- Responsive ------------------------------------------------------------ */
 
+/* Cards: three across, or one column; never two. 1040px keeps the largest
+   upright iPad (1032px) in one column and three columns wide enough to read. */
+@media (max-width: 1040px) {
+  .features-grid { grid-template-columns: 1fr; gap: 2.25rem; }
+  .feature p { max-width: var(--measure); }
+}
+
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: 1fr; }
   .big-f { width: 340px; right: -90px; bottom: -80px; }
@@ -388,7 +390,6 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
   .page-hero .wrap { padding-bottom: 132px; }
   .cta-band .big-f { width: 220px; right: -30px; bottom: -50px; }
   .device { margin-top: 0.5rem; }
-  .features-grid, .features-grid.three { grid-template-columns: 1fr; gap: 2.25rem; }
   .pricing-grid { grid-template-columns: 1fr; }
 }
 
