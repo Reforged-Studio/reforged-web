@@ -258,6 +258,38 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
 .feature h3 .a { color: var(--green-text); flex: none; }
 .feature p { color: var(--ink-2); font-size: 1rem; }
 
+/* How it works: numbered stops joined by a route line, read as a sequence
+   rather than a grid of cards. Four across, two by two, then one column
+   with the route running down the left. */
+.steps {
+  list-style: none; margin: 3rem 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.5rem 2rem;
+}
+.step { position: relative; }
+.step-num {
+  display: grid; place-items: center;
+  width: 48px; height: 48px; border-radius: 12px;
+  background: var(--green); color: var(--hero-ink);
+  font-size: 1.375rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1;
+  margin-bottom: 1.1rem;
+}
+/* Route to the next stop: a line from this number to just short of the
+   next, ending in an arrowhead. */
+.step:not(:last-child)::after,
+.step:not(:last-child)::before { content: ""; position: absolute; }
+.step:not(:last-child)::after {
+  top: 22.5px; height: 3px; left: 60px; right: calc(-2rem + 20px);
+  background: var(--green); border-radius: 2px;
+}
+.step:not(:last-child)::before {
+  top: 18px; right: calc(-2rem + 12px);
+  border-left: 11px solid var(--green);
+  border-top: 6px solid transparent; border-bottom: 6px solid transparent;
+}
+.step h3 { font-size: 1.1875rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+.step p { color: var(--ink-2); font-size: 1rem; }
+
 /* Pricing */
 .pricing-grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -379,6 +411,33 @@ a.sign:hover { background: var(--paper-2); color: var(--ink); }
 @media (max-width: 1040px) {
   .features-grid { grid-template-columns: 1fr; gap: 2.25rem; }
   .feature p { max-width: var(--measure); }
+}
+
+/* Steps two by two: the route runs along each row only. */
+@media (max-width: 900px) {
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.75rem 2.5rem; }
+  .step:nth-child(2n)::after, .step:nth-child(2n)::before { display: none; }
+  .step:not(:last-child)::after { right: calc(-2.5rem + 20px); }
+  .step:not(:last-child)::before { right: calc(-2.5rem + 12px); }
+}
+
+/* Steps in one column: number on the left, the route running down to the
+   next number. */
+@media (max-width: 560px) {
+  .steps { grid-template-columns: 1fr; gap: 2rem; }
+  .step { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 1.1rem; }
+  .step-num { grid-row: 1 / span 2; margin-bottom: 0; }
+  .step h3 { padding-top: 0.55rem; }
+  .step:nth-child(2n)::after, .step:nth-child(2n)::before { display: revert; }
+  .step:not(:last-child)::after {
+    top: 60px; bottom: calc(-2rem + 20px); left: 22.5px; right: auto;
+    width: 3px; height: auto;
+  }
+  .step:not(:last-child)::before {
+    top: auto; bottom: calc(-2rem + 12px); left: 18px; right: auto;
+    border-left: 6px solid transparent; border-right: 6px solid transparent;
+    border-top: 11px solid var(--green); border-bottom: 0;
+  }
 }
 
 @media (max-width: 860px) {
