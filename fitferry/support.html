@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — FitFerry</title>
-  <meta name="description" content="FitFerry support: moving from other apps, what comes over, duplicates and updates, maps in Apple Fitness, exports, purchases, and privacy.">
+  <meta name="description" content="FitFerry support: moving from other apps, what comes over, daily health data, duplicates and updates, maps in Apple Fitness, exports, purchases, and privacy.">
   <meta name="theme-color" content="#1EB093">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231EB093'/><path fill='%23fff' d='M86 21 L69.9 9.4 L69.9 13 L38 13 Q21.2 13 21.2 30.4 L21.2 87 L37.2 87 L37.2 65 L25.4 53.1 L37.2 41.3 L37.2 31 Q37.2 29 39 29 L69.9 29 L69.9 32.7 Z'/><path fill='%23fff' d='M27.2 53.1 L37.6 42.7 L37.7 45.3 L71.6 45.3 L71.6 61 L37.7 61 L37.6 63.6 Z'/></svg>">
   <link rel="stylesheet" href="styles.css">
@@ -52,6 +52,7 @@
         <a class="sign" href="#start"><span class="arr" aria-hidden="true">→</span> GETTING STARTED</a>
         <a class="sign" href="#moving"><span class="arr" aria-hidden="true">→</span> MOVING FROM OTHER APPS</a>
         <a class="sign" href="#imported"><span class="arr" aria-hidden="true">→</span> WHAT GETS IMPORTED</a>
+        <a class="sign" href="#daily"><span class="arr" aria-hidden="true">→</span> DAILY HEALTH DATA</a>
         <a class="sign" href="#duplicates"><span class="arr" aria-hidden="true">→</span> DUPLICATES &amp; UPDATES</a>
         <a class="sign" href="#fitness"><span class="arr" aria-hidden="true">→</span> MAPS &amp; FITNESS</a>
         <a class="sign" href="#exports"><span class="arr" aria-hidden="true">→</span> EXPORTS</a>
@@ -77,7 +78,7 @@
         <details class="q" id="formats">
           <summary><h3>Which files can I use?</h3></summary>
           <div class="answer">
-            <p>GPX, TCX, and FIT files, and zip or .gz archives of them. You don't need to unzip anything first, and FitFerry skips other kinds of files inside a zip. Other formats, such as CSV or KML, need to be converted to one of those.</p>
+            <p>GPX, TCX, and FIT files, and zip or .gz archives of them. You don't need to unzip anything first, and FitFerry skips other kinds of files inside a zip, apart from a Garmin export's <a href="#daily-what">daily health data</a>. Other formats, such as CSV or KML, need to be converted to one of those.</p>
           </div>
         </details>
 
@@ -101,7 +102,7 @@
           <div class="answer">
             <p>After an update that brings over more of each workout, Apple asks you to approve each new kind of data. The next time you import or open the Export tab, Health asks once about running power, running speed, stride length, ground contact time, vertical oscillation, cycling power, cycling speed, and swimming strokes.</p>
             <p>Turn them all on. If one is off, a file that contains that kind of data won't import. It's marked Failed, with a note that Health access is missing and an Open Settings button. <a href="#health-access">Turn the access on</a>, then import the file again.</p>
-            <p>Steps are separate: you're asked about those only if you choose <a href="#cadence">Add Steps</a>.</p>
+            <p>Steps are separate: you're asked about those only if you choose <a href="#cadence">Add Steps</a>. So is <a href="#daily-what">daily health data</a>: Health asks about each kind the first time you import it.</p>
           </div>
         </details>
 
@@ -125,7 +126,8 @@
           <summary><h3>Which platforms or apps can I move my workouts from?</h3></summary>
           <div class="answer">
             <p>Any app, watch, or service that lets you export GPX, TCX, or FIT files. When you have a choice, pick FIT: it usually holds the most detail.</p>
-            <p>The full-account export zips from Strava and Garmin work as they are, with no unzipping. Strava's export supplies each activity's name and type. Garmin keeps activity names in a file FitFerry doesn't read, so you'll see file names instead.</p>
+            <p>The full-account export zips from Strava and Garmin work as they are, with no unzipping. Strava's export supplies each activity's name and type. Garmin keeps activity names in a file FitFerry doesn't read, so you'll see file names instead. A Garmin export can also hold <a href="#daily-what">daily health data</a>.</p>
+            <p>Google Fit workouts come from a Google Takeout export, which also works as it is. FitFerry reads the workouts only, not Google's other health data.</p>
             <p>To find out how to request an export, see that service's own help pages.</p>
           </div>
         </details>
@@ -133,7 +135,7 @@
         <details class="q" id="long-import">
           <summary><h3>What happens during a long import?</h3></summary>
           <div class="answer">
-            <p>FitFerry keeps the screen awake while it works, and one bad file never stops the rest. If your iPhone gets too hot, the import pauses, then carries on by itself once it cools down. A summary at the end shows what was imported and what wasn't.</p>
+            <p>FitFerry keeps the screen awake while it works and shows about how much time is left. One bad file never stops the rest. If your iPhone gets too hot, the import pauses, then carries on by itself once it cools down. A summary at the end shows what was imported and what wasn't.</p>
             <p>Tapping Cancel finishes the current file and marks the rest Not Attempted. If the app closes partway through, FitFerry offers to resume the remaining files the next time you open it. You can always pick the same files again, because workouts already imported are skipped.</p>
           </div>
         </details>
@@ -158,7 +160,8 @@
         <details class="q" id="not-a-workout">
           <summary><h3>Why do some files say "Not a workout"?</h3></summary>
           <div class="answer">
-            <p>Because they hold something else. Exports from Garmin and others can include planned routes, training plans, and device settings alongside your activities, and daily health data such as sleep, resting heart rate, and all-day steps. FitFerry imports workouts only. Nothing is wrong with those files, and nothing of yours was lost. FitFerry groups them together, doesn't import them, and doesn't count them toward your free imports.</p>
+            <p>Because they hold something else. Exports from Garmin and others can include planned routes, training plans, device settings, and all-day monitoring from a watch alongside your activities. Nothing is wrong with those files, and nothing of yours was lost. FitFerry groups them together, doesn't import them, and doesn't count them toward your free imports.</p>
+            <p>A Garmin export's daily health data, such as sleep, resting heart rate, and steps, is shown separately, under Daily Health Data. FitFerry imports it only if you choose to. See <a href="#daily-what">daily health data</a>.</p>
           </div>
         </details>
 
@@ -203,6 +206,14 @@
           </div>
         </details>
 
+        <details class="q" id="calories">
+          <summary><h3>Why are my calories different from Garmin's?</h3></summary>
+          <div class="answer">
+            <p>FitFerry saves a workout's calories as active calories. When a FIT file says how many of its calories are resting calories, FitFerry leaves those out, so Health can show less than Garmin's total. Other files' calories come over as they are.</p>
+            <p>Workouts with pauses imported earlier may show less than the file, too. Import the same file again and tap Update: Health then counts all of the workout's calories and distance. It's free.</p>
+          </div>
+        </details>
+
         <details class="q" id="elevation">
           <summary><h3>Where's my elevation gain?</h3></summary>
           <div class="answer">
@@ -222,6 +233,66 @@
           <summary><h3>What if one file holds several workouts?</h3></summary>
           <div class="answer">
             <p>It imports as a single workout, and a TCX file with several activities imports only the first. If you can, export those activities one by one.</p>
+          </div>
+        </details>
+
+        <h2 id="daily">Daily health data</h2>
+
+        <details class="q" id="daily-what">
+          <summary><h3>What daily health data can FitFerry import?</h3></summary>
+          <div class="answer">
+            <p>From a Garmin export, FitFerry can bring these into Apple Health:</p>
+            <ul>
+              <li><strong>Each day:</strong> resting heart rate and steps.</li>
+              <li><strong>Each night:</strong> respiratory rate, blood oxygen, and sleep stages.</li>
+              <li><strong>Weight:</strong> weigh-ins from a Garmin scale or typed in by hand.</li>
+            </ul>
+            <p>It comes from the full-account export zip, the same one that holds your activities. Daily health data from other apps and services isn't imported. Other daily files in the export, such as heart rate variability and all-day monitoring, are counted but not imported.</p>
+          </div>
+        </details>
+
+        <details class="q" id="daily-choose">
+          <summary><h3>How do I choose what comes in?</h3></summary>
+          <div class="answer">
+            <p>When an export holds daily health data, FitFerry asks Import Daily Health Data? before you import. Each kind it found has its own switch, with how many days or nights the export holds. Every switch starts off, and nothing is added unless you turn it on. Tap Continue, or Don't Import Health Data.</p>
+            <p>The File Inspector shows your choice under Daily Health Data. Tap Change to choose again before you import.</p>
+          </div>
+        </details>
+
+        <details class="q" id="daily-doubles">
+          <summary><h3>Will it double up with data from my Apple Watch or iPhone?</h3></summary>
+          <div class="answer">
+            <p>Not unless you ask it to. A day or night Apple Health already has from another app or device is left as it is. To add FitFerry's reading for those days too, turn on Include Days Health Already Has.</p>
+            <p>Steps add to each day's step total in Apple Health. FitFerry never adds a day it already imported a second time, and it skips steps on a day where it already added a workout's steps with <a href="#cadence">Add Steps</a>.</p>
+          </div>
+        </details>
+
+        <details class="q" id="daily-skipped">
+          <summary><h3>Why were some days or nights skipped?</h3></summary>
+          <div class="answer">
+            <p>In the File Inspector, tap the number skipped to see why. The usual reasons:</p>
+            <ul>
+              <li><strong>Health already has that day</strong> from another app or device, and Include Days Health Already Has is off.</li>
+              <li><strong>Already imported by FitFerry.</strong></li>
+              <li><strong>No reading that day,</strong> for example because the watch wasn't worn.</li>
+              <li><strong>Sleep not confirmed by the watch,</strong> or sleep stages that don't match Garmin's totals for the night.</li>
+              <li><strong>Not a weigh-in,</strong> just a change to your Garmin profile.</li>
+            </ul>
+            <p>After the import, tap the entry in the Import Log to see the same reasons.</p>
+          </div>
+        </details>
+
+        <details class="q" id="daily-delete">
+          <summary><h3>How do I delete daily health data FitFerry added?</h3></summary>
+          <div class="answer">
+            <p>Each import adds an entry to the Import Log for each kind. Tap it, then Delete from Apple Health, to remove the days that import added. Delete Everything FitFerry Imported removes all of it, along with FitFerry's workouts. Other apps' data is never touched.</p>
+          </div>
+        </details>
+
+        <details class="q" id="daily-unlock">
+          <summary><h3>Do I need the unlock for daily health data?</h3></summary>
+          <div class="answer">
+            <p>Yes, importing it needs the unlock. Seeing what your export holds is free. Without the unlock, FitFerry offers it when you tap Import, and your workouts import as usual either way. Daily health data never uses your free imports.</p>
           </div>
         </details>
 
@@ -245,6 +316,14 @@
           </div>
         </details>
 
+        <details class="q" id="add-heart-rate">
+          <summary><h3>What does "Add heart rate to the existing workout" do?</h3></summary>
+          <div class="answer">
+            <p>FitFerry offers it when a file looks like a duplicate of another app's workout that has no heart rate. Instead of a second copy, it adds just the file's heart rate to the workout already in Health. When several files qualify, it asks once for all of them.</p>
+            <p>It never changes anything the other app saved: the workout, its route, distance, and calories stay as they are. To remove the heart rate, tap the file in the Import Log, then Delete from Apple Health. That workout stays. Without the unlock, adding heart rate counts as one of your free imports.</p>
+          </div>
+        </details>
+
         <details class="q" id="update">
           <summary><h3>How do I update workouts I imported with an earlier version?</h3></summary>
           <div class="answer">
@@ -265,7 +344,7 @@
           <summary><h3>How do I delete something FitFerry imported?</h3></summary>
           <div class="answer">
             <p>Tap the workout in the Import Log, then Delete from Apple Health. You can delete that workout or everything imported with it. To remove it all, open the menu at the top of the Import tab and tap Delete Everything FitFerry Imported.</p>
-            <p>FitFerry asks you to confirm first, and only ever removes workouts it added, along with their routes and readings. Deleting is free, but it doesn't give free imports back. Clear Log is different: it empties the list and leaves your workouts in Health.</p>
+            <p>FitFerry asks you to confirm first, and only ever removes what it added: its workouts with their routes and readings, <a href="#daily-delete">daily health data</a>, and <a href="#add-heart-rate">heart rate added</a> to other apps' workouts. Deleting is free, but it doesn't give free imports back. Clear Log is different: it empties the list and leaves your workouts in Health.</p>
           </div>
         </details>
 
@@ -372,21 +451,21 @@
         <details class="q" id="free">
           <summary><h3>What's free?</h3></summary>
           <div class="answer">
-            <p>Your first 3 imports, and everything else: exports, updates, map repairs, finding duplicates, deleting, and saving your Import Log. Importing more than 3 workouts needs the unlock.</p>
+            <p>Your first 3 imports, and everything else: exports, updates, map repairs, finding duplicates, deleting, saving your Import Log, and seeing what an export holds. After those 3, importing more needs the unlock, and so does importing <a href="#daily-unlock">daily health data</a>.</p>
           </div>
         </details>
 
         <details class="q" id="subscription">
           <summary><h3>Is it a subscription?</h3></summary>
           <div class="answer">
-            <p>No. The unlock is a one-time $2.99 purchase for unlimited imports, with no renewal. The price can differ by country.</p>
+            <p>No. The unlock is a one-time $2.99 purchase for unlimited imports and daily health data, with no renewal. The price can differ by country.</p>
           </div>
         </details>
 
         <details class="q" id="counting">
           <summary><h3>What counts as a free import?</h3></summary>
           <div class="answer">
-            <p>Each new workout FitFerry adds to Health, including a likely duplicate you choose to import. Files that are already there, aren't workouts, or can't be read don't count. Deleting workouts or reinstalling the app doesn't reset the count.</p>
+            <p>Each new workout FitFerry adds to Health, including a likely duplicate you choose to import, and each file whose heart rate it <a href="#add-heart-rate">adds to another app's workout</a>. Files that are already there, aren't workouts, or can't be read don't count, and neither does daily health data. Deleting workouts or reinstalling the app doesn't reset the count.</p>
           </div>
         </details>
 
@@ -439,7 +518,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© 2026 <a href="https://reforged.studio/">Reforged Studio</a>. FitFerry is not affiliated with Apple, Strava, or Garmin.</p>
+      <p>© 2026 <a href="https://reforged.studio/">Reforged Studio</a>. FitFerry is not affiliated with Apple, Strava, Garmin, or Google.</p>
       <nav class="footer-nav" aria-label="Footer">
         <a href="privacy.html">Privacy policy</a>
         <a href="support.html">Support</a>

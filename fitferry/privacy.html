@@ -43,7 +43,7 @@
         <span class="tag">Privacy policy</span>
         <h1>Your data never reaches us.</h1>
         <p class="sub">This policy describes how FitFerry handles your information. The short version: FitFerry does its work on your iPhone or iPad, and we collect nothing.</p>
-        <p class="doc-date">Last updated: December 15, 2026</p>
+        <p class="doc-date">Last updated: December 16, 2026</p>
       </div>
     </section>
 
@@ -65,7 +65,7 @@
         </div>
 
         <h2>What FitFerry does with your data</h2>
-        <p>FitFerry reads workout files you choose (GPX, TCX, FIT, or zip and gzip archives containing them) and, at your explicit direction, writes their contents to Apple Health on your device. It also reads workouts from Apple Health: to create the GPX or TCX files you export and then save or share yourself, to spot files already in Health, to find likely duplicates and show you what each one holds, to count the free imports you've used, and to update, repair, or delete workouts it wrote. All of that happens on your device.</p>
+        <p>FitFerry reads workout files you choose (GPX, TCX, FIT, or zip and gzip archives containing them), and the daily health files in a Garmin export, and, at your explicit direction, writes their contents to Apple Health on your device. It also reads workouts from Apple Health: to create the GPX or TCX files you export and then save or share yourself, to spot files already in Health, to find likely duplicates and show you what each one holds, to count the free imports you've used, and to update, repair, or delete workouts it wrote. If you import daily health data, it also reads those kinds of data to skip days Health already has and to check what it wrote. All of that happens on your device.</p>
         <p>All parsing, importing, and exporting is performed locally, on your device. FitFerry has no server component. FitFerry never sends your files or your health data to us. The only part of them it sends anywhere is one map point per workout, which Apple's frameworks send to Apple to look up a place name or a time zone, as described under "What goes to Apple".</p>
 
         <h2>Health data (HealthKit)</h2>
@@ -76,17 +76,19 @@
           <li><strong>Running:</strong> power, speed, stride length, ground contact time, and vertical oscillation.</li>
           <li><strong>Cycling:</strong> power, speed, and cadence.</li>
           <li><strong>Swimming:</strong> stroke count.</li>
-          <li><strong>Steps, only if you choose Add Steps.</strong> FitFerry asks for access to steps the first time you choose it, and never otherwise. The steps it writes come from the cadence in your own file.</li>
+          <li><strong>Steps for a workout, only if you choose Add Steps.</strong> FitFerry asks for access to steps the first time you choose it or import daily steps, and never otherwise. The steps it writes for a workout come from the cadence in your own file.</li>
+          <li><strong>Daily health data, only for the kinds you choose to import:</strong> resting heart rate, respiratory rate, blood oxygen, steps, sleep, and weight. FitFerry asks for access to each kind the first time you import it. What it writes comes from the daily health files in your own Garmin export.</li>
+          <li><strong>Heart rate added to another app's workout, only if you choose Add heart rate to the existing workout.</strong> FitFerry writes the heart rate from your own file over that workout's time. The other app's workout, and everything else it saved, stays as it is.</li>
         </ul>
         <p>FitFerry doesn't ask for any other Health data. With each workout it writes, it also saves details from the file, such as the file's name and the workout's title, so it can recognize that workout later.</p>
         <p>How that data is treated:</p>
         <ul>
-          <li>Health data is written or deleted only at your direction: when you import a file, including to update a workout or repair its map, or delete what FitFerry wrote. If an update is cut short, FitFerry finishes removing the old version's readings the next time it opens. FitFerry reads Health data only for the features described above.</li>
+          <li>Health data is written or deleted only at your direction: when you import a file, including to update a workout, repair its map, add heart rate to another app's workout, or bring in daily health data, or when you delete what FitFerry wrote. If an update is cut short, FitFerry finishes removing the old version's readings the next time it opens. FitFerry reads Health data only for the features described above.</li>
           <li>Health data never reaches us. The only part of it FitFerry sends off your device is one point from a workout's route, which Apple looks up for a place name or time zone (see "What goes to Apple").</li>
           <li>Health data is never used for advertising, marketing, or any similar purpose.</li>
           <li>Health data is never sold, and never shared with or disclosed to anyone else. Files you export go only where you send them.</li>
         </ul>
-        <p>You can review or revoke FitFerry's Health permissions at any time in the Health app or in Settings, and you can delete anything FitFerry has written to Apple Health, either in FitFerry (one workout, one batch, or everything it imported) or directly from the Health app. FitFerry only ever deletes workouts it wrote itself.</p>
+        <p>You can review or revoke FitFerry's Health permissions at any time in the Health app or in Settings, and you can delete anything FitFerry has written to Apple Health, either in FitFerry (one workout, one batch, or everything it imported, including daily health data and heart rate it added) or directly from the Health app. FitFerry only ever deletes what it wrote itself, never another app's workouts.</p>
 
         <h2>What FitFerry does not do</h2>
         <p>Rather than list categories of data we might collect, it's simpler to state what is true: we don't collect any. FitFerry has:</p>
