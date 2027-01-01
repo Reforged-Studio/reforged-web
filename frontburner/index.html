@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Front Burner: Tasks in Focus</title>
+<meta name="description" content="Front Burner is the to-do list that keeps one task in focus: the one on top. Everything else waits its turn. For iPhone, iPad, Mac and Apple Watch.">
+<meta name="theme-color" content="#FAFAF8">
+<link rel="canonical" href="https://reforged.studio/frontburner">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reforged Studio">
+<meta property="og:title" content="Front Burner: Tasks in Focus">
+<meta property="og:description" content="Front Burner is the to-do list that keeps one task in focus: the one on top. Everything else waits its turn. For iPhone, iPad, Mac and Apple Watch.">
+<meta property="og:url" content="https://reforged.studio/frontburner">
+<meta property="og:image" content="https://reforged.studio/frontburner/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Front Burner on a MacBook, an iPad, an iPhone and an Apple Watch, all showing the same task.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Front Burner: Tasks in Focus">
+<meta name="twitter:description" content="Front Burner is the to-do list that keeps one task in focus: the one on top. Everything else waits its turn. For iPhone, iPad, Mac and Apple Watch.">
+<meta name="twitter:image" content="https://reforged.studio/frontburner/og.jpg">
+<link rel="stylesheet" href="frontburner.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="skip" viewBox="0 0 20 20"><path d="M3 4v12l9-6zM16.5 4v12"/></symbol>
+  <symbol id="check" viewBox="0 0 20 20"><path d="M4 11l4 4.5L16 5"/></symbol>
+  <symbol id="steps" viewBox="0 0 24 24"><path d="M19.5 12h-13M13.5 12c-3.5 0-3.5-5.5-7-5.5M13.5 12c-3.5 0-3.5 5.5-7 5.5"/><g fill="currentColor" stroke="none"><circle cx="19.5" cy="12" r="2"/><circle cx="5.5" cy="6.5" r="1.6"/><circle cx="5.5" cy="12" r="1.6"/><circle cx="5.5" cy="17.5" r="1.6"/></g></symbol>
+  <symbol id="note" viewBox="0 0 24 24"><path d="M6 3.5h8l4.5 4.5v12.5H6zM13.500 3.800V8.500h4.700M9 12.500h6M9 16h6"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5.5" y="11" width="13" height="9" rx="2.5" fill="currentColor"/><path d="M8.500 11V8a3.500 3.500 0 017 0v3"/></symbol>
+  <symbol id="house" viewBox="0 0 24 24"><path d="M3.500 11.500L12 4l8.500 7.500M6 10v9.500h12V10M10 19.500v-5h4v5"/></symbol>
+  <symbol id="grip" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></symbol>
+  <symbol id="down" viewBox="0 0 20 20"><path d="M4 7.5l6 6 6-6"/></symbol>
+</defs></svg>
+
+<main>
+<section class="hero" id="hero">
+ <div class="stage" id="stage">
+  <header class="nav">
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="34" height="34">Front Burner</a>
+    <a href="support">Support</a><a href="privacy">Privacy</a>
+  </header>
+
+  <div class="scene" id="scene">
+<div class="wall wide"><div class="up"><div class="row" style="--s:2.55;--x:-1.8" data-d="-7"><span class="it" style="--b:0.198;--o:0.48" data-j="-0.007"><i class="c"></i><span class="t">Water the plants</span></span><span class="it" style="--b:0.195;--o:0.46" data-j="-0.010"><i class="c"></i><span class="t">Cancel the old gym card</span></span><span class="it" style="--b:0.205;--o:0.42" data-j="-0.000"><i class="c"></i><span class="t">Sew the blue button</span></span><span class="it" style="--b:0.209;--o:0.42" data-j="0.004"><i class="c"></i><span class="t">Ask Maya about the trip</span></span><span class="it" style="--b:0.207;--o:0.42" data-j="0.002"><i class="c"></i><span class="t">Clean the coffee machine</span></span></div><div class="row" style="--s:2.75;--x:-4.1" data-d="-6"><span class="it" style="--b:0.188;--o:0.53" data-j="0.002"><i class="c"></i><span class="t">Return the library books</span></span><span class="it" style="--b:0.178;--o:0.47" data-j="-0.008"><i class="c"></i><span class="t">Write to the landlord</span></span><span class="it" style="--b:0.194;--o:0.54" data-j="0.008"><i class="c"></i><span class="t">Buy stamps</span></span><span class="it" style="--b:0.192;--o:0.49" data-j="0.006"><i class="c"></i><span class="t">Update the emergency contacts</span></span></div><div class="row" style="--s:3.00;--x:4.8" data-d="-5"><span class="it" style="--b:0.156;--o:0.58" data-j="-0.011"><i class="c"></i><span class="t">Fix the squeaky gate</span></span><span class="it" style="--b:0.164;--o:0.50" data-j="-0.003"><i class="c"></i><span class="t">Look up train times</span></span><span class="it" style="--b:0.159;--o:0.52" data-j="-0.008"><i class="c"></i><span class="t">Pay water bill</span></span><span class="it" style="--b:0.181;--o:0.51" data-j="0.014"><i class="c"></i><span class="t">Replace the smoke alarm battery</span></span></div><div class="row" style="--s:3.25;--x:0.8" data-d="-4"><span class="it" style="--b:0.156;--o:0.57" data-j="0.008"><i class="c"></i><span class="t">Email Sam the photos</span></span><span class="it" style="--b:0.154;--o:0.54" data-j="0.006"><i class="c"></i><span class="t">Order new checks</span></span><span class="it" style="--b:0.138;--o:0.55" data-j="-0.010"><i class="c"></i><span class="t">Measure the hallway</span></span><span class="it" style="--b:0.158;--o:0.57" data-j="0.010"><i class="c"></i><span class="t">Sign the school form</span></span></div><div class="row" style="--s:3.50;--x:-1.9" data-d="-3"><span class="it" style="--b:0.136;--o:0.62" data-j="0.007"><i class="c"></i><span class="t">Plan the garden beds</span></span><span class="it" style="--b:0.127;--o:0.65" data-j="-0.002"><i class="c"></i><span class="t">Back up the laptop</span></span><span class="it" style="--b:0.139;--o:0.59" data-j="0.010"><i class="c"></i><span class="t">Send the contract to Lena</span></span><span class="it" style="--b:0.135;--o:0.62" data-j="0.006"><i class="c"></i><span class="t">Try the new bakery</span></span></div><div class="row" style="--s:3.80;--x:3.8" data-d="-2"><span class="it" style="--b:0.121;--o:0.64" data-j="0.011"><i class="c"></i><span class="t">Find the spare key</span></span><span class="it" style="--b:0.129;--o:0.62" data-j="0.019" data-n="3"><i class="c"></i><span class="t">Book the restaurant</span></span><span class="it" style="--b:0.111;--o:0.69" data-j="0.001"><i class="c"></i><span class="t">Order furnace filters</span></span><span class="it" style="--b:0.103;--o:0.66" data-j="-0.007"><i class="c"></i><span class="t">Thank Aunt Rosa</span></span></div><div class="row" style="--s:4.10;--x:-4.6" data-d="-1"><span class="it" style="--b:0.100;--o:0.73" data-j="0.009"><i class="c"></i><span class="t">Wash the car</span></span><span class="it" style="--b:0.097;--o:0.74" data-j="0.006" data-n="2"><i class="c"></i><span class="t">Renew passport</span></span><span class="it" style="--b:0.089;--o:0.72" data-j="-0.002" data-n="5"><i class="c"></i><span class="t">Pick up dry cleaning</span></span><span class="it" style="--b:0.098;--o:0.71" data-j="0.007"><i class="c"></i><span class="t">Sort the mail</span></span></div></div><div class="dn"><div class="row" style="--s:4.45;--x:1.0" data-d="0"><span class="it" style="--b:0.075;--o:0.77" data-j="0.003"><i class="c"></i><span class="t">Oil change</span></span><span class="it on" style="--b:0.090;--o:0.74" data-j="0.018"><i class="c"></i><span class="t">Call the dentist</span></span><span class="it" style="--b:0.081;--o:0.70" data-j="0.009"><i class="c"></i><span class="t">Trim the hedge</span></span></div><div class="row" style="--s:4.85;--x:2.0" data-d="1"><span class="it" style="--b:0.100;--o:0.75" data-j="0.009"><i class="c"></i><span class="t">Order the anniversary gift</span></span><span class="it" style="--b:0.105;--o:0.68" data-j="0.014" data-n="1"><i class="c"></i><span class="t">Draft Q1 budget</span></span><span class="it" style="--b:0.091;--o:0.72" data-j="0.000"><i class="c"></i><span class="t">Descale the kettle</span></span></div><div class="row" style="--s:5.30;--x:-4.8" data-d="2"><span class="it" style="--b:0.113;--o:0.63" data-j="0.003"><i class="c"></i><span class="t">Book flights</span></span><span class="it" style="--b:0.102;--o:0.62" data-j="-0.008" data-n="4"><i class="c"></i><span class="t">Print the tickets</span></span><span class="it" style="--b:0.123;--o:0.62" data-j="0.013"><i class="c"></i><span class="t">Hang the mirror</span></span></div><div class="row" style="--s:5.80;--x:-2.5" data-d="3"><span class="it" style="--b:0.130;--o:0.66" data-j="0.001"><i class="c"></i><span class="t">Get a haircut</span></span><span class="it" style="--b:0.120;--o:0.61" data-j="-0.009" data-n="6"><i class="c"></i><span class="t">Reply to Jonas</span></span><span class="it" style="--b:0.135;--o:0.66" data-j="0.006"><i class="c"></i><span class="t">Refill the prescription</span></span></div><div class="row" style="--s:6.40;--x:3.2" data-d="4"><span class="it" style="--b:0.164;--o:0.56" data-j="0.016"><i class="c"></i><span class="t">Check tire pressure</span></span><span class="it" style="--b:0.149;--o:0.57" data-j="0.001"><i class="c"></i><span class="t">Return the ladder</span></span><span class="it" style="--b:0.164;--o:0.63" data-j="0.016"><i class="c"></i><span class="t">Choose a paint color</span></span></div><div class="row" style="--s:7.00;--x:-3.5" data-d="5"><span class="it" style="--b:0.161;--o:0.51" data-j="-0.006"><i class="c"></i><span class="t">Book the dump run</span></span><span class="it" style="--b:0.162;--o:0.54" data-j="-0.005"><i class="c"></i><span class="t">Clear the shelves</span></span><span class="it" style="--b:0.174;--o:0.52" data-j="0.007"><i class="c"></i><span class="t">Find a plumber</span></span></div><div class="row" style="--s:7.60;--x:-5.0" data-d="6"><span class="it" style="--b:0.187;--o:0.49" data-j="0.001"><i class="c"></i><span class="t">Sharpen the knives</span></span><span class="it" style="--b:0.192;--o:0.55" data-j="0.006"><i class="c"></i><span class="t">Send the invitations</span></span><span class="it" style="--b:0.196;--o:0.50" data-j="0.010"><i class="c"></i><span class="t">Order the cake</span></span></div></div></div>
+<div class="wall tall"><div class="up"><div class="row" style="--s:6.90;--x:2.1" data-d="-9"><span class="it" style="--b:0.253;--o:0.42" data-j="0.010"><i class="c"></i><span class="t">Cancel the old gym card</span></span><span class="it" style="--b:0.260;--o:0.42" data-j="0.017"><i class="c"></i><span class="t">Buy stamps</span></span></div><div class="row" style="--s:7.21;--x:6.7" data-d="-8"><span class="it" style="--b:0.238;--o:0.42" data-j="0.014"><i class="c"></i><span class="t">Sew the blue button</span></span><span class="it" style="--b:0.225;--o:0.42" data-j="0.001"><i class="c"></i><span class="t">Water the plants</span></span></div><div class="row" style="--s:7.52;--x:2.4" data-d="-7"><span class="it" style="--b:0.195;--o:0.42" data-j="-0.010"><i class="c"></i><span class="t">Order new checks</span></span><span class="it" style="--b:0.200;--o:0.43" data-j="-0.005"><i class="c"></i><span class="t">Fix the squeaky gate</span></span></div><div class="row" style="--s:7.83;--x:-2.9" data-d="-6"><span class="it" style="--b:0.176;--o:0.45" data-j="-0.010"><i class="c"></i><span class="t">Look up train times</span></span><span class="it" style="--b:0.179;--o:0.46" data-j="-0.007"><i class="c"></i><span class="t">Oil change</span></span></div><div class="row" style="--s:8.14;--x:-2.5" data-d="-5"><span class="it" style="--b:0.156;--o:0.58" data-j="-0.011"><i class="c"></i><span class="t">Sign the school form</span></span><span class="it" style="--b:0.175;--o:0.50" data-j="0.008"><i class="c"></i><span class="t">Return the ladder</span></span></div><div class="row" style="--s:8.45;--x:-4.5" data-d="-4"><span class="it" style="--b:0.147;--o:0.57" data-j="-0.001"><i class="c"></i><span class="t">Measure the hallway</span></span><span class="it" style="--b:0.140;--o:0.61" data-j="-0.008"><i class="c"></i><span class="t">Get a haircut</span></span></div><div class="row" style="--s:8.76;--x:8.9" data-d="-3"><span class="it" style="--b:0.132;--o:0.62" data-j="0.003"><i class="c"></i><span class="t">Pay water bill</span></span><span class="it" style="--b:0.120;--o:0.58" data-j="-0.009"><i class="c"></i><span class="t">Email Sam the photos</span></span></div><div class="row" style="--s:9.07;--x:-2.8" data-d="-2"><span class="it" style="--b:0.106;--o:0.69" data-j="-0.004"><i class="c"></i><span class="t">Hang the mirror</span></span><span class="it" style="--b:0.103;--o:0.61" data-j="-0.007"><i class="c"></i><span class="t">Order furnace filters</span></span></div><div class="row" style="--s:9.38;--x:8.1" data-d="-1"><span class="it" style="--b:0.096;--o:0.66" data-j="0.005"><i class="c"></i><span class="t">Sort the mail</span></span><span class="it" style="--b:0.096;--o:0.65" data-j="0.005" data-n="2"><i class="c"></i><span class="t">Renew passport</span></span><span class="it" style="--b:0.096;--o:0.75" data-j="0.005"><i class="c"></i><span class="t">Wash the car</span></span></div></div><div class="dn"><div class="row" style="--s:9.69;--x:8.0" data-d="0"><span class="it" style="--b:0.088;--o:0.76" data-j="0.016"><i class="c"></i><span class="t">Trim the hedge</span></span><span class="it on" style="--b:0.070;--o:0.73" data-j="-0.004"><i class="c"></i><span class="t">Call the dentist</span></span><span class="it" style="--b:0.070;--o:0.77" data-j="-0.007"><i class="c"></i><span class="t">Plan the garden beds</span></span></div><div class="row" style="--s:10.00;--x:0.6" data-d="1"><span class="it" style="--b:0.104;--o:0.68" data-j="0.013"><i class="c"></i><span class="t">Book flights</span></span><span class="it" style="--b:0.086;--o:0.73" data-j="-0.005" data-n="1"><i class="c"></i><span class="t">Draft Q1 budget</span></span></div><div class="row" style="--s:10.31;--x:8.7" data-d="2"><span class="it" style="--b:0.125;--o:0.69" data-j="0.015" data-n="3"><i class="c"></i><span class="t">Print the tickets</span></span><span class="it" style="--b:0.124;--o:0.68" data-j="0.014"><i class="c"></i><span class="t">Thank Aunt Rosa</span></span></div><div class="row" style="--s:10.62;--x:-4.9" data-d="3"><span class="it" style="--b:0.134;--o:0.61" data-j="0.005"><i class="c"></i><span class="t">Send the contract to Lena</span></span><span class="it" style="--b:0.118;--o:0.57" data-j="-0.011"><i class="c"></i><span class="t">Reply to Jonas</span></span></div><div class="row" style="--s:10.93;--x:-4.0" data-d="4"><span class="it" style="--b:0.144;--o:0.60" data-j="-0.004"><i class="c"></i><span class="t">Find a plumber</span></span><span class="it" style="--b:0.167;--o:0.57" data-j="0.019" data-n="4"><i class="c"></i><span class="t">Order the cake</span></span></div><div class="row" style="--s:11.24;--x:7.9" data-d="5"><span class="it" style="--b:0.187;--o:0.59" data-j="0.020"><i class="c"></i><span class="t">Check tire pressure</span></span><span class="it" style="--b:0.167;--o:0.51" data-j="-0.000"><i class="c"></i><span class="t">Clear the shelves</span></span></div><div class="row" style="--s:11.55;--x:-4.9" data-d="6"><span class="it" style="--b:0.180;--o:0.47" data-j="-0.006"><i class="c"></i><span class="t">Find the spare key</span></span><span class="it" style="--b:0.194;--o:0.54" data-j="0.008"><i class="c"></i><span class="t">Back up the laptop</span></span></div><div class="row" style="--s:11.86;--x:6.1" data-d="7"><span class="it" style="--b:0.208;--o:0.48" data-j="0.003"><i class="c"></i><span class="t">Order the anniversary gift</span></span><span class="it" style="--b:0.219;--o:0.42" data-j="0.014"><i class="c"></i><span class="t">Try the new bakery</span></span></div><div class="row" style="--s:12.17;--x:2.9" data-d="8"><span class="it" style="--b:0.241;--o:0.45" data-j="0.017"><i class="c"></i><span class="t">Book the restaurant</span></span><span class="it" style="--b:0.236;--o:0.42" data-j="0.012"><i class="c"></i><span class="t">Descale the kettle</span></span></div><div class="row" style="--s:12.48;--x:-5.8" data-d="9"><span class="it" style="--b:0.256;--o:0.42" data-j="0.013"><i class="c"></i><span class="t">Choose a paint color</span></span><span class="it" style="--b:0.257;--o:0.43" data-j="0.014"><i class="c"></i><span class="t">Sharpen the knives</span></span></div><div class="row" style="--s:12.79;--x:-1.9" data-d="10"><span class="it" style="--b:0.263;--o:0.42" data-j="0.001"><i class="c"></i><span class="t">Refill the prescription</span></span><span class="it" style="--b:0.273;--o:0.42" data-j="0.011"><i class="c"></i><span class="t">Buy a bike lock</span></span></div><div class="row" style="--s:13.10;--x:-6.7" data-d="11"><span class="it" style="--b:0.274;--o:0.42" data-j="-0.007"><i class="c"></i><span class="t">Return the library books</span></span><span class="it" style="--b:0.295;--o:0.42" data-j="0.014"><i class="c"></i><span class="t">Update the contacts</span></span></div><div class="row" style="--s:13.41;--x:5.9" data-d="12"><span class="it" style="--b:0.319;--o:0.42" data-j="0.019"><i class="c"></i><span class="t">Write to the landlord</span></span><span class="it" style="--b:0.299;--o:0.42" data-j="-0.001"><i class="c"></i><span class="t">Pick up dry cleaning</span></span></div><div class="row" style="--s:13.72;--x:-6.6" data-d="13"><span class="it" style="--b:0.307;--o:0.42" data-j="-0.012"><i class="c"></i><span class="t">Book the dump run</span></span><span class="it" style="--b:0.328;--o:0.42" data-j="0.009"><i class="c"></i><span class="t">Send the invitations</span></span></div><div class="row" style="--s:14.03;--x:7.8" data-d="14"><span class="it" style="--b:0.340;--o:0.42" data-j="0.002"><i class="c"></i><span class="t">Ask Maya about the trip</span></span><span class="it" style="--b:0.352;--o:0.42" data-j="0.014"><i class="c"></i><span class="t">Clean the kettle</span></span></div></div></div>
+    <div class="cap" id="cap">
+      <div>
+        <h1><span><span id="count" style="display:inline">Fifty things</span> to do.</span> <span>One to do now.</span></h1>
+        <p>Front Burner is the to-do list that keeps your top task in focus, and everything else out of the way.</p>
+      </div>
+      <!-- At release, swap this span for: <a class="get" href="https://apps.apple.com/app/id6854840503">Download on the App Store</a> -->
+      <span class="get soon">Coming soon to the App Store</span>
+    </div>
+  </div>
+
+  <div class="nowsec" id="nowsec">
+    <div class="cardwrap">
+      <div class="card" id="card">
+        <div class="bg"></div>
+        <div class="lab rest">NOW</div>
+        <div class="name"><span id="name">Call the dentist</span></div>
+        <div class="skip rest" aria-hidden="true"><svg class="ico"><use href="#skip"/></svg>Skip</div>
+        <div class="hole" id="hole"></div>
+      </div>
+      <div class="next late" aria-hidden="true"><span>Up next · <b id="left">49</b></span><svg class="ico"><use href="#down"/></svg></div>
+    </div>
+    <div class="say late">
+      <h2>The top task takes the screen.</h2>
+      <p>Whatever is first on your list becomes the Now card, big and impossible to miss. Finish it, and the next one steps up.</p>
+    </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec every lead">
+  <h2 class="soft">In focus on every screen you own.</h2>
+  <p>The task on top is the same one everywhere you look. Switch on iCloud and your iPhone, iPad, Mac and Apple Watch <strong>all stay in step</strong>, through your own iCloud and nowhere else. It’s free, and there’s no account to make.</p>
+  <img class="alldev" src="img/devices.png" width="1800" height="1173" loading="lazy" alt="Front Burner on a MacBook, an iPad, an iPhone and an Apple Watch, all showing the same task: Call the dentist.">
+  <div class="places">
+    <div class="view home"><img src="img/home.jpg" width="900" height="1295" loading="lazy" alt="An iPhone Home Screen with the Front Burner widget at the top, showing the same task with a check button."></div>
+    <div class="wrist"><img src="img/watch-stack.png" width="560" height="880" loading="lazy" alt="An Apple Watch with the same task on a card in the Smart Stack, with a check button."></div>
+    <div class="where">
+      <h3>You don’t even have to open it.</h3>
+      <dl>
+        <div><dt>Home Screen</dt><dd>A widget with your Now task. Check it off right there.</dd></div>
+        <div><dt>Smart Stack</dt><dd>The same task on a card on your Apple Watch, one tap from done.</dd></div>
+        <div><dt>Lock Screen</dt><dd>In view every time you pick up your phone.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec wait">
+  <h2 class="soft">Everything else, <span>on the back burner.</span></h2>
+  <div class="cols">
+    <div class="drag" role="img" aria-label="A list being put in order: Order furnace filters is dragged up two places, and the tasks it passes move down.">
+      <div class="dr "><i class="o"></i><span>Draft Q1 budget</span><svg class="ico g"><use href="#grip"/></svg></div>
+      <div class="dr d2"><i class="o"></i><span>Renew passport</span><svg class="ico g"><use href="#grip"/></svg></div>
+      <div class="dr d3"><i class="o"></i><span>Book flights</span><svg class="ico g"><use href="#grip"/></svg></div>
+      <div class="dr d4"><i class="o"></i><span>Order furnace filters</span><svg class="ico g"><use href="#grip"/></svg></div>
+      <div class="dr "><i class="o"></i><span>Water the plants</span><svg class="ico g"><use href="#grip"/></svg></div>
+    </div>
+    <div>
+      <p class="big"><strong>Your order is the only order.</strong> Drag a task up when it matters more, or down when it can wait. Nothing shuffles your list for you.</p>
+      <p>The rest of your list folds under a single line, one tap away. If something due is sitting too far down, you get a gentle nudge. The move is yours.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec style">
+  <div class="top">
+    <h2 class="soft">Track it your way.</h2>
+    <p>You know what you’ll keep up with. Pick your style. Switch on only what you’ll use, and the rest stays out of sight.</p>
+  </div>
+  <div class="ways">
+    <figure class="w1">
+      <div class="list" role="img" aria-label="Basic: the task Send the invitations.">
+        <div class="tr far"><i class="o"></i><span>Draft Q1 budget</span><svg class="ico g"><use href="#grip"/></svg></div>
+        <div class="tr"><i class="o"></i><span>Send the invitations</span><svg class="ico g"><use href="#grip"/></svg></div>
+        <div class="tr far"><i class="o"></i><span>Renew passport</span><svg class="ico g"><use href="#grip"/></svg></div>
+      </div>
+      <figcaption><b>Basic</b><p>Just the name. Switch on Basic mode and the whole app is add, order, do.</p></figcaption>
+    </figure>
+    <figure class="w2">
+      <div class="list" role="img" aria-label="A little more: the task Send the invitations, with Due Friday.">
+        <div class="tr far"><i class="o"></i><span>Draft Q1 budget</span><svg class="ico g"><use href="#grip"/></svg></div>
+        <div class="tr"><i class="o"></i><span>Send the invitations<small class="due">Due Friday</small></span><svg class="ico"><use href="#note"/></svg><svg class="ico"><use href="#lock"/></svg><svg class="ico g"><use href="#grip"/></svg></div>
+        <div class="tr far"><i class="o"></i><span>Renew passport</span><svg class="ico g"><use href="#grip"/></svg></div>
+      </div>
+      <figcaption><b>A little more</b><p>Give it a due date or a note, or make it repeat. Mark it private and its name stays off your Lock Screen and Apple Watch, and off your widgets if you like.</p></figcaption>
+    </figure>
+    <figure class="w3">
+      <div class="list" role="img" aria-label="The works: the task Send the invitations, with Due Friday, From Pat and Mom’s 70th (2/4).">
+        <div class="tr far"><i class="o"></i><span>Draft Q1 budget</span><svg class="ico g"><use href="#grip"/></svg></div>
+        <div class="tr"><i class="o"></i><span>Send the invitations<small><b class="due">Due Friday</b> · From Pat</small><small class="pj"><svg class="ico"><use href="#steps"/></svg>Mom’s 70th (2/4)</small></span><svg class="ico"><use href="#note"/></svg><svg class="ico"><use href="#house"/></svg><svg class="ico g"><use href="#grip"/></svg></div>
+        <div class="tr far"><i class="o"></i><span>Renew passport</span><svg class="ico g"><use href="#grip"/></svg></div>
+      </div>
+      <figcaption><b>The works</b><em>Front Burner+</em><p>Put it in a project, mark it Work or Home, and share tasks with someone.</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec priv">
+  <h2 class="soft"><span>No account.</span> <span>No ads.</span> <span>No tracking.</span></h2>
+  <div class="two">
+    <p><strong>Your list stays on your device.</strong> There is nothing to sign up for. Open the app and add your first task.</p>
+    <p><strong>Some tasks are nobody’s business.</strong> Mark one private and it shows as “Private task” on your Lock Screen and Apple Watch, and its name can stay off your Home Screen widgets too.</p>
+  </div>
+</section>
+
+<div class="band">
+<section class="sec plus">
+  <div class="top">
+    <h2 class="soft" aria-label="Front Burner+">Front <span>Burner<i class="plus-mark">+</i></span></h2>
+    <p><span>Separate work from home.</span> <span>Group related tasks.</span> <span>Share and assign tasks with other people.</span></p>
+  </div>
+  <div class="feat">
+    <div><h3>Work and Home</h3><p>See work tasks during work hours and home tasks the rest of the time. You set the schedule, and one tap switches view whenever you like.</p></div>
+    <div class="shot"><img src="img/workhome.jpg" width="900" height="651" loading="lazy" alt="A switch reading All, Work and Home with Work selected, above a list of only the work tasks, such as Send the contract to Lena and Review the vendor quote."></div>
+  </div>
+  <div class="feat flip">
+    <div class="steps">
+      <div class="shot"><img src="img/project-page.jpg" width="900" height="642" loading="lazy" alt="The project Mom’s 70th, 1 of 4 done. Pick a date is done, Send the invitations is Now, Book the restaurant is 2nd and Order the cake is 4th."></div>
+      <img class="up-now" src="img/project-now.jpg" width="800" height="311" loading="lazy" alt="The Now card: Send the invitations, Mom’s 70th, 2 of 4.">
+    </div>
+    <div><h3>Projects</h3><p>Keep the parts of a bigger task together and see how far along it is. Each step takes its place in your one list, so the next one turns up on your Now card like anything else.</p></div>
+  </div>
+  <div class="feat">
+    <div><h3>Shared</h3><p>Hand a task to someone else who uses Front Burner, and see when it’s done. They can send you tasks, too.</p></div>
+    <div class="sent">
+      <div class="shot"><img src="img/shared.jpg" width="900" height="667" loading="lazy" alt="The Shared page. Pat and Sam have each sent you a task to accept or decline. Of the tasks you sent to Pat, Book the DJ is pending and Confirm the headcount is accepted."></div>
+      <img class="came-back" src="img/shared-done.jpg" width="900" height="119" loading="lazy" alt="Order balloons, sent to Pat, is crossed out and done.">
+    </div>
+  </div>
+  <div class="last">
+    <div class="shot dark"><img src="img/focus.jpg" width="900" height="1053" loading="lazy" alt="The focus timer on one task, Call the dentist, with 18 minutes and 42 seconds left."></div>
+    <div><h3>Focus timer</h3><p>Hard to get started? Give the one task 25 minutes, then take a short break. A Pomodoro-style timer, right on your Now card.</p></div>
+  </div>
+</section>
+</div>
+
+<section class="sec know">
+  <h2>Good to know</h2>
+  <dl>
+    <div><dt>How do I add a task?</dt><dd>Type it and it’s on your list. Write “tomorrow” and the due date sets itself, or “every Friday” and it repeats. Or ask Siri to add one without opening the app.</dd></div>
+    <div><dt>How do I complete a task?</dt><dd>Hold its circle until it fills. A tap does nothing, and you can put back anything you’ve finished.</dd></div>
+    <div><dt>Do I need an account?</dt><dd>No. Open the app and start adding tasks.</dd></div>
+    <div><dt>Where is my list kept?</dt><dd>On your device. If you switch on iCloud, it’s also kept in your own iCloud so your devices stay in step.</dd></div>
+    <div><dt>What is Front Burner+?</dt><dd>One purchase that adds four extras: Work and Home, Projects, Shared and Focus timer. Everything else is free.</dd></div>
+    <div><dt>What does it run on?</dt><dd>iPhone, iPad, Apple Watch, and any Mac with Apple silicon.</dd></div>
+  </dl>
+  <a class="sup" href="support">More in Support</a>
+</section>
+
+<section class="sec end">
+  <svg class="rings" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" stroke-width="5.4"/><circle cx="32" cy="32" r="17" stroke-width="5.4" opacity=".5"/><circle cx="32" cy="32" r="5" fill="#F2622A" stroke="none" opacity=".75"/></svg>
+  <h2><span>One thing on the front burner.</span><span class="then">Get it done.</span><span class="then">Then the next.</span></h2>
+  <div class="act">
+    <!-- At release, swap this span for: <a class="get" href="https://apps.apple.com/app/id6854840503">Download on the App Store</a> -->
+    <span class="get soon">Coming soon to the App Store</span>
+    <p>Free for iPhone, iPad, Mac and Apple Watch.</p>
+  </div>
+</section>
+</main>
+
+<footer><a href="/">Reforged Studio</a><a href="support">Support</a><a href="privacy">Privacy</a></footer>
+
+<div class="undo" id="undo"><span id="said" role="status"></span><button type="button" id="undoBtn">Undo</button></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var root=document.documentElement, stage=$('#stage'), hero=$('#hero'), scene=$('#scene'), cap=$('#cap'), sec=$('#nowsec'),
+    card=$('#card'), nameEl=$('#name'), hole=$('#hole'), bg=$('.bg',card), toast=$('#undo'), said=$('#said');
+root.classList.add('js');
+var calm=matchMedia('(prefers-reduced-motion:reduce)');
+
+/* The app's circle, 46 units across with 3-unit strokes and rings 7 apart. */
+var ART='<svg viewBox="0 0 46 46" aria-hidden="true"><circle class="r2" cx="23" cy="23" r="35.5"/><circle class="r1" cx="23" cy="23" r="28.5"/><circle class="r0" cx="23" cy="23" r="21.5"/><path class="k" d="M15.5 24.2l5.2 5.6L31 17"/></svg>';
+function button(){var b=document.createElement('button');b.type='button';b.className='ring';b.innerHTML=ART;return b}
+
+var wallBtn=button(), cardBtn=button(); hole.appendChild(cardBtn);
+var wall, on, history=[], left=50, busy=false, lastBtn;
+function label(it){return $('.t',it).textContent}
+
+/* ---- which task is sharp ---- */
+function seat(it){                       // put the focus on one task
+  on=it; it.classList.add('on');
+  var c=$('.c',it); c.appendChild(wallBtn);
+  wallBtn.className=cardBtn.className='ring';
+  var say='Complete: '+label(it); wallBtn.setAttribute('aria-label',say); cardBtn.setAttribute('aria-label',say);
+  var n=label(it);
+  nameEl.textContent=n;
+}
+function depth(){                        // everything softens with its distance from the sharp row
+  var f=+on.parentNode.dataset.d;
+  $$('.row',wall).forEach(function(r){
+    var d=Math.abs(r.dataset.d-f);
+    $$('.it',r).forEach(function(i){
+      i.style.setProperty('--b',Math.max(.07,.072+.019*d+ +i.dataset.j).toFixed(3));
+      i.style.setProperty('--o',Math.max(.42,.74-.04*d).toFixed(2));
+    });
+  });
+}
+function box(el){var a=el.getBoundingClientRect(),s=stage.getBoundingClientRect();return {x:a.left-s.left,y:a.top-s.top,w:a.width,h:a.height}}
+function slide(it){                      // bring its row along until the whole task is in view
+  var b=box(it), W=stage.clientWidth, m=Math.min(28,W*.05), s=0;
+  if(b.x<m) s=m-b.x; else if(b.x+b.w>W-m) s=W-m-b.x-b.w;
+  if(s){var r=it.parentNode; r.style.setProperty('--sx',((parseFloat(r.style.getPropertyValue('--sx'))||0)+s)+'px')}
+}
+function still(fn){                      // measure with the wall at rest
+  var t=wall.style.transform; wall.style.transform='none'; var v=fn(); wall.style.transform=t; return v;
+}
+function pick(){
+  return still(function(){
+    var W=stage.clientWidth, top=90, low=box(cap).y-10, f=box(on);
+    var can=$$('.it:not(.gone):not(.ticked)',wall).filter(function(i){var b=box(i);return i!==on&&b.w<W-40&&b.y>top&&b.y+b.h<low});
+    can.sort(function(a,b){
+      var na=+a.dataset.n||99, nb=+b.dataset.n||99; if(na!==nb) return na-nb;
+      var A=box(a),B=box(b); return Math.hypot(A.x-f.x,2*(A.y-f.y))-Math.hypot(B.x-f.x,2*(B.y-f.y));
+    });
+    return can[0];
+  });
+}
+var ONES='Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen'.split(' '), TENS='  Twenty Thirty Forty Fifty'.split(' ');
+function words(n){return n<20?ONES[n]:TENS[n/10|0]+(n%10?'-'+ONES[n%10].toLowerCase():'')}
+function tally(){$('#count').textContent=words(left)+(left===1?' thing':' things');$('#left').textContent=left-1}
+
+/* ---- completing, and undo ---- */
+var toastT;
+function complete(btn){
+  if(busy) return; busy=true; lastBtn=btn;
+  var it=on, next=pick(), had=document.activeElement===btn;
+  if(!next){busy=false;reset();return}
+  wallBtn.className=cardBtn.className='ring ok'; it.classList.add('ticked','set');
+  setTimeout(function(){
+    it.classList.remove('on'); it.classList.add('gone');
+    history.push(it); left--; tally();
+    seat(next); depth(); still(function(){slide(next)});
+    if(had||document.activeElement===document.body) btn.focus({preventScroll:true});
+    said.textContent='Done: '+label(it); toast.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(hide,5000);
+    measured=null; paint(); busy=false;
+  },calm.matches?350:520);
+}
+function hide(){if(toast.contains(document.activeElement)){toastT=setTimeout(hide,2000);return}toast.classList.remove('show')}
+$('#undoBtn').addEventListener('click',function(){
+  var it=history.pop(); if(!it||busy) return;
+  on.classList.remove('on'); on.classList.add('set'); it.classList.remove('gone','ticked');
+  left++; tally(); seat(it); depth();
+  clearTimeout(toastT); toast.classList.remove('show'); said.textContent='';
+  (lastBtn||wallBtn).focus({preventScroll:true}); measured=null; paint();
+});
+function reset(){
+  history=[]; left=50; tally();
+  $$('.it',wall).forEach(function(i){i.classList.remove('gone','ticked','on')});
+  $$('.row',wall).forEach(function(r){r.style.removeProperty('--sx')});
+  seat(first(wall)); depth(); measured=null; paint();
+}
+function first(w){return $$('.it',w).filter(function(i){return label(i).indexOf('Call the dentist')===0})[0]}
+
+function hold(b){
+  var t,hint,began=0,handled=false;
+  function start(){if(busy) return; handled=true; began=Date.now(); b.classList.remove('tap'); b.classList.add('hold'); clearTimeout(t); t=setTimeout(function(){began=0;b.classList.remove('hold');complete(b)},500)}
+  function stop(quiet){
+    clearTimeout(t); if(!began) return; began=0; b.classList.remove('hold');
+    if(quiet!==true){b.classList.add('tap'); clearTimeout(hint); hint=setTimeout(function(){b.classList.remove('tap')},260)}
+  }
+  b.addEventListener('pointerdown',function(e){if(e.button) return; start()});
+  b.addEventListener('pointerup',stop); b.addEventListener('pointerleave',function(){stop(true)}); b.addEventListener('pointercancel',function(){stop(true)});
+  b.addEventListener('contextmenu',function(e){e.preventDefault()});
+  b.addEventListener('keydown',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault(); if(!e.repeat) start()}});
+  b.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault(); stop()}});
+  b.addEventListener('blur',function(){stop(true)});
+  b.addEventListener('click',function(){if(!handled) complete(b); handled=false}); // assistive tech sends a bare click
+}
+hold(wallBtn); hold(cardBtn);
+
+/* ---- scroll: the wall recedes, the sharp task becomes the card ---- */
+var fx=false, measured=null, p=0, mx=0, my=0, cx=0, cy=0, raf=0;
+function clamp(v){return v<0?0:v>1?1:v}
+function span(a,b){return clamp((p-a)/(b-a))}
+function io(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function out(t){return 1-Math.pow(1-t,3)}
+function mix(a,b,t){return a+(b-a)*t}
+var rest=$$('.rest',card), late=$$('.late',sec);
+function clear(){[nameEl,hole,bg,wall,cap].concat(rest,late).forEach(function(e){e&&e.removeAttribute('style')}); sec.style.visibility=''; $$('.lift').forEach(function(e){e.classList.remove('lift')})}
+function measure(){
+  nameEl.style.transform=hole.style.transform='none'; nameEl.style.display='inline-block';
+  return still(function(){
+    var s=box($('.t',on)), r=box(wallBtn), n=box(nameEl), h=box(hole), c=box(card);
+    return {s:s,r:r,n:n,h:h,c:c,k:parseFloat(getComputedStyle(on).fontSize)/parseFloat(getComputedStyle(nameEl).fontSize),
+      lh:parseFloat(getComputedStyle(on).lineHeight)||s.h, nl:parseFloat(getComputedStyle(nameEl).lineHeight)};
+  });
+}
+function paint(){
+  if(!fx) return;
+  var run=hero.offsetHeight-stage.offsetHeight;
+  p=clamp(-hero.getBoundingClientRect().top/run/.74);
+  if(p>0&&!measured) measured=measure();
+  $$('.lift',wall).forEach(function(e){if(e!==on||!p)e.classList.remove('lift')});
+  if(p>0) on.classList.add('lift');
+  sec.style.visibility=p>0?'visible':'hidden';
+  var w=io(span(0,.5));
+  wall.style.opacity=1-w; wall.style.transform=w?'scale('+(1-.1*w)+')':''; 
+  cap.style.opacity=1-span(0,.2); cap.style.visibility=p>.2?'hidden':'visible';
+  if(!p){measured=null;return}
+  var m=measured, g=io(span(.02,.62)), gx=io(span(.2,.66)), gy=io(span(.02,.4)), ink=span(.05,.12);
+  // the surface opens out from the task
+  var pad=m.r.w*.55, x0=m.r.x-pad, x1=m.s.x+m.s.w+pad, y0=m.s.y-pad*.55, y1=m.s.y+m.s.h+pad*.55;
+  bg.style.opacity=out(span(.03,.14));
+  bg.style.left=mix(x0-m.c.x,0,g)+'px'; bg.style.right=mix(m.c.x+m.c.w-x1,0,g)+'px';
+  bg.style.top=mix(y0-m.c.y,0,g)+'px'; bg.style.bottom=mix(m.c.y+m.c.h-y1,0,gy)+'px';
+  // the words travel to the top left
+  var k=mix(m.k,1,g), sy=m.s.y+m.s.h/2-m.nl*m.k/2;
+  nameEl.style.transform='translate('+mix(m.s.x-m.n.x,0,g)+'px,'+mix(sy-m.n.y,0,g)+'px) scale('+k+')';
+  var v=Math.round(mix(23,255,ink)); nameEl.style.color='rgb('+v+','+v+','+Math.round(mix(27,255,ink))+')';
+  // the circle drops first, then crosses, so it never runs over the words
+  hole.style.transform='translate('+mix(m.r.x-m.h.x,0,gx)+'px,'+mix(m.r.y-m.h.y,0,gy)+'px) scale('+mix(m.r.w/m.h.w,1,gx)+')';
+  rest.forEach(function(e){e.style.opacity=span(.55,.72)});
+  late.forEach(function(e,i){var t=out(span(.64+i*.08,.86+i*.08)); e.style.opacity=t; e.style.transform='translateY('+(1-t)*22+'px)'; e.style.filter=t<1?'blur('+(1-t)*9+'px)':''});
+}
+
+/* Drift: the surroundings move a few pixels, the sharp row never does. */
+function drift(){
+  raf=0; cx+=(mx-cx)*.07; cy+=(my-cy)*.07;
+  var f=+on.parentNode.dataset.d;
+  $$('.row',wall).forEach(function(r){var d=r.dataset.d-f; r.style.translate=d?(-cx*d*2.6).toFixed(2)+'px '+(-cy*d*.7).toFixed(2)+'px':'0 0'});
+  if(Math.abs(mx-cx)+Math.abs(my-cy)>.004) raf=requestAnimationFrame(drift);
+}
+addEventListener('pointermove',function(e){
+  if(!fx||e.pointerType!=='mouse'||p>.5) return;
+  mx=e.clientX/innerWidth*2-1; my=e.clientY/innerHeight*2-1; if(!raf) raf=requestAnimationFrame(drift);
+},{passive:true});
+
+var tick=0; addEventListener('scroll',function(){if(hero.getBoundingClientRect().bottom<innerHeight*.6) toast.classList.remove('show'); if(!tick) tick=requestAnimationFrame(function(){tick=0;paint()})},{passive:true});
+
+function setup(){
+  var w=$$('.wall').filter(function(x){return getComputedStyle(x).display!=='none'})[0];
+  if(w!==wall){if(wall) wall.removeAttribute('style'); wall=w; reset()}
+  var want=!calm.matches&&innerHeight>=600&&innerHeight<=1700;
+  if(want!==fx){fx=want; root.classList.toggle('fx',fx); if(!fx){clear(); $$('.row').forEach(function(r){r.style.translate=''})}}
+  measured=null; paint();
+}
+var rt,lw=0; addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(setup,80)});
+calm.addEventListener('change',setup);
+setup();
+if('IntersectionObserver' in window){
+  var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ob.unobserve(e.target)}})},{rootMargin:'0px 0px -22% 0px'});
+  $$('.soft').forEach(function(e){ob.observe(e)});
+}else $$('.soft').forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body>
+</html>
