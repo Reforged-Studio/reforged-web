@@ -188,13 +188,9 @@ h3{font-size:clamp(28px,2.7vw,42px);line-height:1.06;letter-spacing:-.038em;font
 .steps{position:relative;padding:0 7% 13% 0}
 .up-now{position:absolute;right:0;bottom:0;width:64%;border-radius:7%/18%;box-shadow:0 0 0 1px #4A4A54,0 26px 60px -16px rgb(0 0 0/.55)}
 /* the finished one is lifted out of the list, in its own place */
-.sent{position:relative;margin-bottom:5%}
-.came-back{position:absolute;left:-4%;width:104%;max-width:none;top:91.5%;border-radius:2.2%/16%;box-shadow:0 0 0 1px var(--line),0 24px 46px -12px rgb(23 23 27/.42)}
-.last{display:grid;grid-template-columns:clamp(150px,14vw,210px) minmax(0,25em);gap:clamp(24px,3vw,48px);align-items:center;margin-top:clamp(64px,7.4vw,120px);padding-top:clamp(40px,4.4vw,68px);border-top:1px solid #34343C}
-.last .shot{border:1px solid #3A3A43;border-radius:22px}
-.last h3{font-size:clamp(22px,1.9vw,29px);margin-bottom:8px}
-.last p{font-size:clamp(17px,1.25vw,19px);line-height:1.45}
-.dark{background:var(--now)}
+.cycle{position:relative}
+.cycle .w,.cycle .h{position:absolute;inset:0;height:100%}
+.cycle .h{opacity:0}
 
 .know h2{font-size:clamp(28px,2.7vw,42px);letter-spacing:-.038em}
 .know dl{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,3vw,44px) clamp(28px,5vw,80px);margin-top:26px;padding-top:28px;border-top:1px solid var(--line)}
@@ -211,7 +207,8 @@ h3{font-size:clamp(28px,2.7vw,42px);line-height:1.06;letter-spacing:-.038em;font
 .end .act{display:flex;flex-wrap:wrap;align-items:center;gap:22px 32px;margin-top:clamp(44px,5vw,76px)}
 footer{border-top:1px solid var(--line);padding:30px var(--gut) 40px;display:flex;flex-wrap:wrap;gap:12px 30px;font-size:16px;color:var(--ink2)}
 footer a{text-decoration:none;display:inline-block;padding:4px 0}
-footer a:first-child{margin-right:auto;color:var(--ink);font-weight:600}
+footer span{margin-right:auto;padding:4px 0}
+footer span a{color:var(--ink);font-weight:600;padding:0}
 
 /* ---- undo ---- */
 .undo{position:fixed;z-index:20;left:50%;top:80px;transform:translate(-50%,-12px);display:flex;align-items:center;gap:6px;max-width:calc(100vw - 32px);background:#fff;border:1px solid var(--line);border-radius:30px;box-shadow:0 18px 44px -16px rgb(23 23 27/.35);padding:6px 6px 6px 20px;font-size:17px;opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility 0s .25s}
@@ -237,6 +234,7 @@ footer a:first-child{margin-right:auto;color:var(--ink);font-weight:600}
   .card .bg{border-radius:28px}
 }
 @media (max-width:520px){
+  footer span{flex-basis:100%}
   .get{width:100%}
   .nav{font-size:15px;padding-top:18px}
   .ways figure{display:block}.ways figcaption{margin-top:20px}
@@ -244,7 +242,6 @@ footer a:first-child{margin-right:auto;color:var(--ink);font-weight:600}
   .places{gap:30px}.where{margin-top:14px}
   .alldev{width:122%;max-width:none;margin-left:-10%}
   .band .shot{border-radius:20px}
-  .last{grid-template-columns:120px minmax(0,1fr);gap:20px}
   .know dl{gap:24px}
   .wait h2{font-size:min(42px,9.7vw)}
   .wrist img{width:58%}
@@ -258,6 +255,9 @@ footer a:first-child{margin-right:auto;color:var(--ink);font-weight:600}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}
   .ring.hold .r1{transition-delay:.06s!important}.ring.hold .r2{transition-delay:.2s!important}.ring.hold .r0,.ring.hold .k{transition-delay:.38s!important}}
 @media (prefers-reduced-motion:no-preference){
+  .cycle .w{animation:wh-w 12s infinite}.cycle .h{animation:wh-h 12s infinite}
+  @keyframes wh-w{0%,30%{opacity:0}34%,68%{opacity:1}68.01%,100%{opacity:0}}
+  @keyframes wh-h{0%,63%{opacity:0}67%,95%{opacity:1}99%,100%{opacity:0}}
   .it.on:not(.set){animation:pull 1.3s cubic-bezier(.3,.6,.2,1) .15s backwards}
   @keyframes pull{from{filter:blur(.16em);color:rgb(23 23 27/.6)}}
   .drag .dr{animation:loop 7s linear infinite}
