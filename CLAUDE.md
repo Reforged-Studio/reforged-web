@@ -43,13 +43,24 @@ owner says so explicitly, per change; sessions never propose it.
 `.claude/settings.json` denies `git push` and `git merge` at the tool-permission level, so this
 isn't just a written rule — a handed branch commit+push block is the only path to production.
 
+## One folder — the only copy on this Mac
+
+- `/Users/bobferriola/ReforgedStudioWebsite` is the only copy of this site on this Mac. No other
+  clones, worktrees or temporary publishing copies.
+- An app's planning chat may write website prompts, but they run in a session opened in this
+  folder, not in the app's own project.
+- At the start, a session checks `git status`, and brings `main` up to date before branching. If
+  another project's unfinished work is there, it stops and tells the owner; it never makes a second
+  copy to get around it.
+- One website session at a time.
+
 ## Structure
 
 - `index.html` — landing page. All CSS in one inline `<style>`, Google Fonts, inline-SVG grain.
   Root `README.md` documents its lockup math; read it before touching the wordmark.
-- `streetproof/` · `fitferry/` · `stopspotter/` — each has `index.html`, `privacy.html`,
-  `support.html` (the last two are required App Store Connect fields) plus its own images, and its
-  own `README.md` (StopSpotter also `CHANGES.md`). Read the folder's README before editing it.
+- `streetproof/` · `fitferry/` · `stopspotter/` · `frontburner/` — each has `index.html`,
+  `privacy.html`, `support.html` (the last two are required App Store Connect fields) plus its own
+  images, and its own `README.md` (StopSpotter also `CHANGES.md`). Read the folder's README before editing it.
 - **Nothing is generated** — every file is hand-edited. Leave alone unless asked:
   `stopspotter/stopscout.css` (pre-rename copy, referenced by no page), `stopspotter/incoming/`,
   `stopspotter/reference/`.
@@ -57,8 +68,8 @@ isn't just a written rule — a handed branch commit+push block is the only path
 ## Styling — inconsistent by history
 
 Root `index.html` uses an inline `<style>` with its own `--surface-*/--ink-*/--ember*` tokens.
-`fitferry/` and `stopspotter/` each have one external stylesheet shared by all three pages — the
-pattern to follow. `streetproof/` is the wart: **three separate inline `<style>` blocks**, one per
+`fitferry/`, `stopspotter/` and `frontburner/` each have one external stylesheet shared by all three
+pages — the pattern to follow. `streetproof/` is the wart: **three separate inline `<style>` blocks**, one per
 page, each re-declaring `--sp-*` with a slightly different subset. They have already drifted; a
 token change there must be made in all three files.
 
@@ -73,6 +84,7 @@ session never edits an app repo.
 | `streetproof/` | `StreetProof` | `docs/design/streetproof-design-spec.md` + its `## Owner amendments` blocks (**amendments supersede** the sections they name) | `StreetProof/UI/DesignTokens.swift` |
 | `fitferry/` | `FitFerry` | `docs/design/fitferry-redesign-spec.md` (v1.2, supersedes v1.1) | `FitFerry/Design/FFDesign.swift` — owner amendments live in its **header comment**, not the spec |
 | `stopspotter/` | `StopSpotter` | `docs/design/stopscout-design-spec.md` + its `A…` amendment ledger; `stopscout-selection-model.md` supersedes §5.4/§7; `stopscout-addendum-*.md` | `StopSpotter/UI/DesignTokens.swift`; palette of record `StopSpotterShared/WidgetPalette.swift` |
+| `frontburner/` | `FrontBurner` | `docs/design/settled.html` (screens); `docs/FOUNDATION.md` (facts) | `Shared/Theme.swift` |
 
 **Where site CSS conflicts with an app repo's tokens, the app repo wins and the site CSS is the bug.**
 Known live drift: `streetproof/*` uses `--sp-blue: #0290FE`, which appears nowhere in StreetProof
